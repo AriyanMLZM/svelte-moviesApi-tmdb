@@ -1680,18 +1680,6 @@
 },
 {
   "_id": {
-    "$oid": "6995ef8728d01d0b8f217b4e"
-  },
-  "title": "Spider-Man: Across the Spider-Verse",
-  "input_title": "Spider-Man: Across the Spider-Verse",
-  "date": "2023",
-  "poster": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-  "id": "569094",
-  "rate": 8.3,
-  "__v": 0
-},
-{
-  "_id": {
     "$oid": "6995ef6d28d01d0b8f217ab0"
   },
   "title": "Spider-Man: Across the Spider-Verse",
@@ -2144,18 +2132,6 @@
   "poster": "/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
   "id": "9806",
   "rate": 7.7,
-  "__v": 0
-},
-{
-  "_id": {
-    "$oid": "6995ef8828d01d0b8f217b50"
-  },
-  "title": "The Intouchables",
-  "input_title": "The Intouchables",
-  "date": "2011",
-  "poster": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
-  "id": "77338",
-  "rate": 8.3,
   "__v": 0
 },
 {
