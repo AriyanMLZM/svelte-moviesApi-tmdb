@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onDestroy, onMount } from 'svelte'
+	import { onDestroy, onMount, tick } from 'svelte'
 	import movies from '../constants/tmdb-ids.movies-datas.json'
 	import { List, Trending, PageSelector } from '../lib/index.svelte'
 
@@ -9,13 +9,15 @@
 	const length = movies.length
 	const pages = Math.ceil(length / packSize)
 	const storedPage = Number(sessionStorage.getItem('pageMovies'))
-	let index: number = storedPage < 1 || storedPage > pages ? 1 : storedPage
+	let index: number =
+		Number.isInteger(storedPage) && storedPage >= 1 && storedPage <= pages ? storedPage : 1
+	let listContainer: HTMLDivElement
 
 	onMount(() => {
 		restoreScroll('movies')
 	})
 
-	const changeIndex = (action: string) => {
+	const changeIndex = async (action: string) => {
 		switch (action) {
 			case 'up':
 				index = index === pages ? 1 : index + 1
@@ -25,6 +27,8 @@
 				break
 		}
 		sessionStorage.setItem('pageMovies', index.toString())
+		await tick()
+		listContainer.scrollIntoView({ behavior: 'smooth', block: 'start' })
 	}
 
 	$: paginatedItems = movies.slice((index - 1) * packSize, index * packSize)
@@ -41,5 +45,7 @@
 	Watched
 </h2>
 <PageSelector {pages} {changeIndex} {index} {length} />
-<List data={paginatedItems} type={'movie'} />
+<div bind:this={listContainer}>
+	<List data={paginatedItems} type={'movie'} />
+</div>
 <PageSelector {pages} {changeIndex} {index} {length} />
