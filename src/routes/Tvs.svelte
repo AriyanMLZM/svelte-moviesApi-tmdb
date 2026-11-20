@@ -10,24 +10,28 @@
 	const storedPage = Number(sessionStorage.getItem('pageTvs'))
 	let index: number =
 		Number.isInteger(storedPage) && storedPage >= 1 && storedPage <= pages ? storedPage : 1
-	let listContainer: HTMLDivElement
+	let pageSelector: HTMLDivElement
 
 	onMount(() => {
 		restoreScroll('shows')
 	})
 
-	const changeIndex = async (action: string) => {
-		switch (action) {
-			case 'up':
-				index = index === pages ? 1 : index + 1
-				break
-			case 'down':
-				index = index === 1 ? pages : index - 1
-				break
+	const changeIndex = async (action: 'up' | 'down' | number) => {
+		if (typeof action === 'number') {
+			index = action
+		} else {
+			switch (action) {
+				case 'up':
+					index = index === pages ? 1 : index + 1
+					break
+				case 'down':
+					index = index === 1 ? pages : index - 1
+					break
+			}
 		}
 		sessionStorage.setItem('pageTvs', index.toString())
 		await tick()
-		listContainer.scrollIntoView({ behavior: 'smooth', block: 'start' })
+		pageSelector.scrollIntoView({ behavior: 'smooth', block: 'start' })
 	}
 
 	$: paginatedItems = tvs.slice((index - 1) * packSize, index * packSize)
@@ -43,8 +47,8 @@
 <h2 class="text-[1.2rem] text-center font-bold text-white mt-[10px]">
 	Watched
 </h2>
-<PageSelector {pages} {changeIndex} {index} {length} />
-<div bind:this={listContainer}>
-	<List data={paginatedItems} type={'tv'} />
+<div bind:this={pageSelector}>
+	<PageSelector {pages} {changeIndex} {index} {length} />
 </div>
+<List data={paginatedItems} type={'tv'} />
 <PageSelector {pages} {changeIndex} {index} {length} />
