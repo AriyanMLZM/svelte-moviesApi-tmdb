@@ -47,7 +47,7 @@
 <h2 class="text-[1.2rem] text-center font-bold text-white mt-[10px]">
 	Watched
 </h2>
-<div bind:this={pageSelector}>
+<div bind:this={pageSelector} class="scroll-mt-[60px]">
 	<PageSelector {pages} {changeIndex} {index} {length} />
 </div>
 <List data={paginatedItems} type={'tv'} />
