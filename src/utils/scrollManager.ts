@@ -3,28 +3,65 @@ export const saveScroll = (route: string) => {
 	sessionStorage.setItem(`scroll-${route}`, window.scrollY.toString())
 }
 
-// restore the scroll pos safely after all dom and async contents were rendered.
-let observer: MutationObserver
+// Wait until the route can reach the saved position before restoring it.
+let isInitialRestore = true
+let restoreObserver: MutationObserver | undefined
+let restoreTimeout: ReturnType<typeof setTimeout> | undefined
+let restoreFrame: number | undefined
 export const restoreScroll = (route: string) => {
-	const restoreY = Number(sessionStorage.getItem(`scroll-${route}`)) || 0
+	restoreObserver?.disconnect()
+	restoreObserver = undefined
+	if (restoreTimeout !== undefined) clearTimeout(restoreTimeout)
+	if (restoreFrame !== undefined) cancelAnimationFrame(restoreFrame)
+
+	const savedScroll = sessionStorage.getItem(`scroll-${route}`)
+	const isInitialCall = isInitialRestore
+	isInitialRestore = false
+	const restoreY = savedScroll === null ? 0 : Number(savedScroll)
+	if (
+		!Number.isFinite(restoreY) ||
+		restoreY < 0 ||
+		(isInitialCall && restoreY === 0)
+	) {
+		return Promise.resolve()
+	}
 
 	return new Promise<void>((resolve) => {
-		if (observer) observer.disconnect()
+		let completed = false
+		const finish = () => {
+			if (completed) return
+			completed = true
+			restoreObserver?.disconnect()
+			restoreObserver = undefined
+			if (restoreTimeout !== undefined) clearTimeout(restoreTimeout)
+			restoreTimeout = undefined
+			restoreFrame = undefined
 
-		observer = new MutationObserver(() => {
-			if (document.readyState === 'complete') {
-				setTimeout(() => {
-					window.scrollTo({
-						top: restoreY,
-						behavior: 'smooth',
-					})
-					observer.disconnect()
-					resolve()
-				}, 50)
-			}
+			const maxScroll = Math.max(
+				0,
+				document.documentElement.scrollHeight - window.innerHeight,
+			)
+			window.scrollTo({
+				top: Math.min(restoreY, maxScroll),
+				behavior: 'smooth',
+			})
+			resolve()
+		}
+		const restoreWhenReachable = () => {
+			const maxScroll = Math.max(
+				0,
+				document.documentElement.scrollHeight - window.innerHeight,
+			)
+			if (maxScroll >= restoreY) finish()
+		}
+
+		restoreObserver = new MutationObserver(restoreWhenReachable)
+		restoreObserver.observe(document.body, { childList: true, subtree: true })
+		restoreTimeout = setTimeout(finish, 2000)
+		restoreFrame = requestAnimationFrame(() => {
+			restoreFrame = undefined
+			restoreWhenReachable()
 		})
-
-		observer.observe(document.body, { childList: true, subtree: true })
 	})
 }
 
