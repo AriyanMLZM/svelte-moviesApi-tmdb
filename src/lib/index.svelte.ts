@@ -14,6 +14,7 @@ import EpisodesList from './EpisodesList.svelte'
 import Trending from './Trending.svelte'
 import Image from './Image.svelte'
 import PageSelector from './PageSelector.svelte'
+import WatchedSearch from './WatchedSearch.svelte'
 
 export {
 	Navbar,
@@ -32,4 +33,5 @@ export {
 	Trending,
 	Image,
 	PageSelector,
+	WatchedSearch,
 }
