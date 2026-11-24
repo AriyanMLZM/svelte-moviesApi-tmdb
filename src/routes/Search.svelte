@@ -1,50 +1,25 @@
 <script lang="ts">
-	import { onMount } from 'svelte'
-	import { List, Error, Loader, BackButton } from '../lib/index.svelte'
+	import { onDestroy, onMount } from 'svelte'
+	import { BackButton } from '../lib/index.svelte'
+	import SearchResults from '../lib/SearchResults.svelte'
 	document.title = 'Movotopia | Search'
 
 	let value: string = ''
 	let debouncedValue: string = ''
 	let inputEl: HTMLInputElement
-	let debounceTimeout: ReturnType<typeof setTimeout>
+	let debounceTimeout: ReturnType<typeof setTimeout> | undefined
 
 	$: {
-		clearTimeout(debounceTimeout)
+		if (debounceTimeout !== undefined) clearTimeout(debounceTimeout)
 		debounceTimeout = setTimeout(() => {
 			debouncedValue = value
 		}, 500)
 	}
 
-	$: searchingMovies = search(debouncedValue, 'movie')
-	$: searchingTvs = search(debouncedValue, 'tv')
-
 	onMount(() => inputEl.focus())
-
-	const search = async (phrase: string, type: string) => {
-		if (phrase === '') {
-			return []
-		}
-		const resTmdb = await fetch(
-			`${import.meta.env.VITE_PROXY_API}https://api.themoviedb.org/3/search/${type}?api_key=${import.meta.env.VITE_TMDB_API_KEY}%26query=${phrase}`,
-		)
-		const { results } = await resTmdb.json()
-		if (results.length === 0) return []
-		if (results.length > 10) results.length = 10
-		const modifiedResults = results.map((item: any) => {
-			return {
-				id: item.id,
-				title: item.title || item.name,
-				date: item.release_date
-					? item.release_date.split('-')[0]
-					: item.first_air_date
-						? item.first_air_date.split('-')[0]
-						: '',
-				poster: item.poster_path,
-				rate: item.vote_average ? item.vote_average.toFixed(1) : 0,
-			}
-		})
-		return { modifiedResults, type }
-	}
+	onDestroy(() => {
+		if (debounceTimeout !== undefined) clearTimeout(debounceTimeout)
+	})
 </script>
 
 <div class="px-[20px]">
@@ -60,26 +35,6 @@
 	/>
 </section>
 <div class="min-h-screen">
-	{#await searchingMovies}
-		<div class="w-full h-[250px]">
-			<Loader />
-		</div>
-	{:then result: any}
-		{#if result.modifiedResults}
-			<h2 class="text-[1.2rem] text-white text-center">Movies</h2>
-		{/if}
-		<List data={result.modifiedResults} type={result.type} />
-	{:catch error}
-		<Error msg={error.message} />
-	{/await}
-	{#await searchingTvs}
-		<div class="w-full h-[250px]">
-			<Loader />
-		</div>
-	{:then result: any}
-		{#if result.modifiedResults}
-			<h2 class="text-[1.2rem] text-white text-center">Shows</h2>
-		{/if}
-		<List data={result.modifiedResults} type={result.type} />
-	{/await}
+	<SearchResults query={debouncedValue} type="movie" title="Movies" />
+	<SearchResults query={debouncedValue} type="tv" title="Shows" />
 </div>
