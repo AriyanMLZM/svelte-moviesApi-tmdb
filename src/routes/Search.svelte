@@ -6,6 +6,7 @@
 
 	let value: string = ''
 	let debouncedValue: string = ''
+	let selectedType: 'movie' | 'tv' = 'movie'
 	let inputEl: HTMLInputElement
 	let debounceTimeout: ReturnType<typeof setTimeout> | undefined
 
@@ -34,7 +35,32 @@
 		bind:this={inputEl}
 	/>
 </section>
+<div class="flex justify-center gap-[10px] px-[20px]">
+	<button
+		type="button"
+		aria-pressed={selectedType === 'movie'}
+		on:click={() => (selectedType = 'movie')}
+		class={selectedType === 'movie'
+			? 'rounded-[12px] bg-primary px-[20px] py-[8px] font-bold text-white'
+			: 'rounded-[12px] bg-black/30 px-[20px] py-[8px] text-white hover:bg-white/20'}
+	>
+		Movies
+	</button>
+	<button
+		type="button"
+		aria-pressed={selectedType === 'tv'}
+		on:click={() => (selectedType = 'tv')}
+		class={selectedType === 'tv'
+			? 'rounded-[12px] bg-primary px-[20px] py-[8px] font-bold text-white'
+			: 'rounded-[12px] bg-black/30 px-[20px] py-[8px] text-white hover:bg-white/20'}
+	>
+		TV Shows
+	</button>
+</div>
 <div class="min-h-screen">
-	<SearchResults query={debouncedValue} type="movie" title="Movies" />
-	<SearchResults query={debouncedValue} type="tv" title="Shows" />
+	<SearchResults
+		query={debouncedValue}
+		type={selectedType}
+		title={selectedType === 'movie' ? 'Movies' : 'Shows'}
+	/>
 </div>
