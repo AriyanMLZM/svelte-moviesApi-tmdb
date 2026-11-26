@@ -30,6 +30,7 @@
 	}
 
 	export let query: string
+	export let year: string | number | null | undefined
 	export let type: MediaType
 	export let title: string
 
@@ -37,6 +38,7 @@
 	let totalResults = 0
 	let totalPages = 0
 	let activeQuery = ''
+	let activeYear: string | number | null | undefined = ''
 	let activeType: MediaType = type
 	let requestVersion = 0
 	let requestController: AbortController | undefined
@@ -49,15 +51,19 @@
 	$: isLoading = pendingPages.has(currentPage)
 	$: currentError = pageErrors.get(currentPage)
 
-	$: if (query !== activeQuery || type !== activeType) {
+	$: if (query !== activeQuery || year !== activeYear || type !== activeType) {
 		activeQuery = query
+		activeYear = year
 		activeType = type
-		startSearch(query)
+		startSearch(query, year)
 	}
 
 	onDestroy(() => requestController?.abort())
 
-	const startSearch = (searchQuery: string) => {
+	const startSearch = (
+		searchQuery: string,
+		searchYear: string | number | null | undefined,
+	) => {
 		requestVersion += 1
 		requestController?.abort()
 		requestController = undefined
@@ -71,12 +77,13 @@
 		if (!searchQuery.trim()) return
 
 		requestController = new AbortController()
-		void loadApiPage(1, searchQuery, requestVersion, requestController.signal)
+		void loadApiPage(1, searchQuery, searchYear, requestVersion, requestController.signal)
 	}
 
 	const loadApiPage = async (
 		page: number,
 		searchQuery: string,
+		searchYear: string | number | null | undefined,
 		version: number,
 		signal: AbortSignal,
 	) => {
@@ -88,8 +95,18 @@
 		pageErrors = nextErrors
 
 		try {
+			const yearValue =
+				typeof searchYear === 'number'
+					? Number.isInteger(searchYear)
+						? String(searchYear)
+						: ''
+					: String(searchYear ?? '').trim()
+			const yearParameter =
+				yearValue === ''
+					? ''
+					: `%26${type === 'movie' ? 'year' : 'primary_release_year'}=${encodeURIComponent(yearValue)}`
 			const response = await fetch(
-				`${import.meta.env.VITE_PROXY_API}https://api.themoviedb.org/3/search/${type}?api_key=${import.meta.env.VITE_TMDB_API_KEY}%26query=${encodeURIComponent(searchQuery)}%26page=${page}`,
+				`${import.meta.env.VITE_PROXY_API}https://api.themoviedb.org/3/search/${type}?api_key=${import.meta.env.VITE_TMDB_API_KEY}%26query=${encodeURIComponent(searchQuery)}${yearParameter}%26page=${page}`,
 				{ signal },
 			)
 			if (!response.ok)
@@ -144,6 +161,7 @@
 			pageRequest = loadApiPage(
 				currentPage,
 				activeQuery,
+				activeYear,
 				requestVersion,
 				requestController.signal,
 			)
