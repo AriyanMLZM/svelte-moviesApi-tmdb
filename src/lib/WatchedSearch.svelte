@@ -11,18 +11,18 @@
 
 	const dispatch = createEventDispatcher<{ filterschange: void }>()
 	let titleQuery = ''
-	let fromYear: number | undefined
-	let toYear: number | undefined
+	let fromYear: number | null | undefined
+	let toYear: number | null | undefined
 
 	$: yearRangeInvalid =
-		fromYear !== undefined && toYear !== undefined && fromYear > toYear
+		fromYear != null && toYear != null && fromYear > toYear
 	$: filteredItems = yearRangeInvalid
 		? []
 		: items.filter((item) => {
 				const titleMatches = item.title.toLowerCase().includes(titleQuery.trim().toLowerCase())
 				const year = Number(item.date)
-				const fromMatches = fromYear === undefined || (Number.isFinite(year) && year >= fromYear)
-				const toMatches = toYear === undefined || (Number.isFinite(year) && year <= toYear)
+				const fromMatches = fromYear == null || (Number.isFinite(year) && year >= fromYear)
+				const toMatches = toYear == null || (Number.isFinite(year) && year <= toYear)
 
 				return titleMatches && fromMatches && toMatches
 			})
