@@ -15,7 +15,7 @@
 			use:link
 			class="flex-center flex-col hover:bg-white/30 active:bg-white/30 rounded-[20px]"
 		>
-			<div class="w-full min-h-[120px] rounded-[20px] overflow-hidden">
+			<div class="aspect-[2/3] w-full overflow-hidden rounded-[20px]">
 				<Image
 					src={import.meta.env.VITE_PROXY_API +
 						import.meta.env.VITE_TMDB_IMAGE_URL_POSTER +

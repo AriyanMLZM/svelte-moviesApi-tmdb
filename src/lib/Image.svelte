@@ -8,23 +8,26 @@
 </script>
 
 <div
-	class={`w-full h-full flex-center bg-white/20 ${loading ? ' animate-pulse' : ''}`}
+	class="relative flex h-full w-full items-center justify-center overflow-hidden bg-white/10"
 >
 	{#if !imageError}
 		<img
 			{src}
 			{alt}
-			class="w-full h-full object-cover"
+			class={`h-full w-full object-cover transition-opacity duration-300 ${loading ? 'opacity-0' : 'opacity-100'}`}
 			on:load={() => (loading = false)}
 			on:error={() => {
 				loading = false
 				imageError = true
 			}}
 		/>
+		{#if loading}
+			<div class="absolute inset-0 animate-pulse bg-white/10" aria-hidden="true"></div>
+		{/if}
 	{:else}
 		<Icon
 			icon="clarity:image-solid"
-			class="text-[#111] text-[1.8rem]"
+			class="text-[1.8rem] text-[#111]"
 		/>
 	{/if}
 </div>

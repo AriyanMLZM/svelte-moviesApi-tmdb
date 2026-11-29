@@ -14,15 +14,18 @@
 	let fromYear: number | null | undefined
 	let toYear: number | null | undefined
 
-	$: yearRangeInvalid =
-		fromYear != null && toYear != null && fromYear > toYear
+	$: yearRangeInvalid = fromYear != null && toYear != null && fromYear > toYear
 	$: filteredItems = yearRangeInvalid
 		? []
 		: items.filter((item) => {
-				const titleMatches = item.title.toLowerCase().includes(titleQuery.trim().toLowerCase())
+				const titleMatches = item.title
+					.toLowerCase()
+					.includes(titleQuery.trim().toLowerCase())
 				const year = Number(item.date)
-				const fromMatches = fromYear == null || (Number.isFinite(year) && year >= fromYear)
-				const toMatches = toYear == null || (Number.isFinite(year) && year <= toYear)
+				const fromMatches =
+					fromYear == null || (Number.isFinite(year) && year >= fromYear)
+				const toMatches =
+					toYear == null || (Number.isFinite(year) && year <= toYear)
 
 				return titleMatches && fromMatches && toMatches
 			})
@@ -37,16 +40,9 @@
 	}
 </script>
 
-<section class="mx-[20px] my-[20px] rounded-[20px] bg-black/30 p-[16px] text-white sm:p-[20px]">
-	<div class="mb-[12px] flex items-center justify-end gap-[12px]">
-		<button
-			type="button"
-			on:click={clearFilters}
-			class="text-[0.85rem] text-primary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
-		>
-			Clear filters
-		</button>
-	</div>
+<section
+	class="mx-[20px] my-[20px] rounded-[20px] bg-black/30 p-[16px] text-white sm:p-[20px]"
+>
 	<div class="grid grid-cols-1 gap-[12px] sm:grid-cols-3">
 		<label class="flex flex-col gap-[6px] text-[0.85rem]">
 			Title
@@ -88,4 +84,13 @@
 			The starting year must be earlier than the ending year.
 		</p>
 	{/if}
+	<div class="flex items-center justify-end gap-[12px] mt-[20px]">
+		<button
+			type="button"
+			on:click={clearFilters}
+			class="text-[0.85rem] text-primary hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+		>
+			Clear filters
+		</button>
+	</div>
 </section>

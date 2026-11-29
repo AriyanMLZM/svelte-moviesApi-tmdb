@@ -2,7 +2,7 @@
 	import { onDestroy, tick } from 'svelte'
 	import ErrorMessage from './Error.svelte'
 	import List from './List.svelte'
-	import Loader from './Loader.svelte'
+	import ListSkeleton from './ListSkeleton.svelte'
 	import PageSelector from './PageSelector.svelte'
 
 	type MediaType = 'movie' | 'tv'
@@ -188,9 +188,7 @@
 		{#if currentError}
 			<ErrorMessage msg={currentError.message} />
 		{:else if isLoading}
-			<div class="w-full h-[250px]">
-				<Loader />
-			</div>
+			<ListSkeleton count={20} />
 		{:else if totalResults > 0}
 			<List data={currentResults} {type} />
 			<PageSelector
