@@ -1,6 +1,6 @@
 [{
   "_id": {
-    "$oid": "6995f135d2f1fbbbb20727be"
+    "$oid": "6b2534675d97ba7ef4c1c6c1"
   },
   "title": "12 Monkeys",
   "input_title": "12 Monkeys",
@@ -8,23 +8,46 @@
   "poster": "/w5u1PqBYfDyfrlkxADTA38jYG3I.jpg",
   "id": "60948",
   "rate": 7.4,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f136d2f1fbbbb20727c2"
+    "$oid": "6b2534675d97ba7ef4c1c6c5"
   },
   "title": "13 Reasons Why",
   "input_title": "13 Reasons Why",
   "date": "2017",
   "poster": "/nel144y4dIOdFFid6twN5mAX9Yd.jpg",
   "id": "66788",
-  "rate": 7.6,
+  "rate": 7.5,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f11fd2f1fbbbb207273e"
+    "$oid": "6b2534735d97ba7ef4c1c719"
+  },
+  "title": "1883",
+  "input_title": "1883",
+  "date": "2021",
+  "poster": "/waLbm384SQDwLTCn6ttPqQS5kfV.jpg",
+  "id": "118357",
+  "rate": 8.3,
+  "genres": [
+    "Drama",
+    "Western"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2534555d97ba7ef4c1c641"
   },
   "title": "After Life",
   "input_title": "After Life",
@@ -32,11 +55,15 @@
   "poster": "/6eJf4h9XcvqK64vbx27EFlLVURm.jpg",
   "id": "79410",
   "rate": 7.9,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f141d2f1fbbbb20727fe"
+    "$oid": "6b2534705d97ba7ef4c1c701"
   },
   "title": "Alien: Earth",
   "input_title": "Alien Earth",
@@ -44,11 +71,14 @@
   "poster": "/yueXS3q8BtoWekcHOATFHicLl3e.jpg",
   "id": "157239",
   "rate": 7.3,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f11fd2f1fbbbb2072742"
+    "$oid": "6b2534555d97ba7ef4c1c645"
   },
   "title": "American Dad!",
   "input_title": "American Dad",
@@ -56,23 +86,30 @@
   "poster": "/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
   "id": "1433",
   "rate": 7,
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f11fd2f1fbbbb2072740"
+    "$oid": "6b2534555d97ba7ef4c1c643"
   },
   "title": "Arcane",
   "input_title": "Arcane",
   "date": "2021",
-  "poster": "/fqldf2t8ztc9aiwn3k6mlX3tvRT.jpg",
+  "poster": "/87C0wecB8bHb1PsrKBI4kJiEkgV.jpg",
   "id": "94605",
-  "rate": 8.8,
+  "rate": 8.7,
+  "genres": [
+    "Animation"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ed2f1fbbbb20727f0"
+    "$oid": "6b25346e5d97ba7ef4c1c6f3"
   },
   "title": "Attack on Titan",
   "input_title": "Attack on Titan",
@@ -80,23 +117,29 @@
   "poster": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
   "id": "1429",
   "rate": 8.7,
+  "genres": [
+    "Animation"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f122d2f1fbbbb2072750"
+    "$oid": "6b2534575d97ba7ef4c1c653"
   },
   "title": "Band of Brothers",
   "input_title": "Band of Brothers",
   "date": "2001",
-  "poster": "/8JMXquNmdMUy2n2RgW8gfOM0O3l.jpg",
+  "poster": "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
   "id": "4613",
   "rate": 8.6,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f120d2f1fbbbb2072746"
+    "$oid": "6b2534565d97ba7ef4c1c649"
   },
   "title": "Banshee",
   "input_title": "Banshee",
@@ -104,11 +147,15 @@
   "poster": "/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
   "id": "41727",
   "rate": 8,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f121d2f1fbbbb207274a"
+    "$oid": "6b2534575d97ba7ef4c1c64d"
   },
   "title": "Barry",
   "input_title": "Barry",
@@ -116,11 +163,16 @@
   "poster": "/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg",
   "id": "73107",
   "rate": 7.9,
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f122d2f1fbbbb2072752"
+    "$oid": "6b2534585d97ba7ef4c1c655"
   },
   "title": "Better Call Saul",
   "input_title": "Better Call Saul",
@@ -128,11 +180,15 @@
   "poster": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
   "id": "60059",
   "rate": 8.7,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f122d2f1fbbbb207274e"
+    "$oid": "6b2534575d97ba7ef4c1c651"
   },
   "title": "Big Mouth",
   "input_title": "Big Mouth",
@@ -140,11 +196,15 @@
   "poster": "/1Zio9w1tAd3r5Gu4d9AzTSx2hnT.jpg",
   "id": "74204",
   "rate": 7.6,
+  "genres": [
+    "Comedy",
+    "Animation"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f121d2f1fbbbb207274c"
+    "$oid": "6b2534575d97ba7ef4c1c64f"
   },
   "title": "Black Mirror",
   "input_title": "Black Mirror",
@@ -152,11 +212,15 @@
   "poster": "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
   "id": "42009",
   "rate": 8.3,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f123d2f1fbbbb2072754"
+    "$oid": "6b2534585d97ba7ef4c1c657"
   },
   "title": "BoJack Horseman",
   "input_title": "Bojack Horseman",
@@ -164,23 +228,32 @@
   "poster": "/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
   "id": "61222",
   "rate": 8.5,
+  "genres": [
+    "Animation",
+    "Comedy",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f120d2f1fbbbb2072748"
+    "$oid": "6b2534565d97ba7ef4c1c64b"
   },
   "title": "Breaking Bad",
   "input_title": "Breaking Bad",
   "date": "2008",
-  "poster": "/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg",
+  "poster": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
   "id": "1396",
-  "rate": 8.9,
+  "rate": 9,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f144d2f1fbbbb207280e"
+    "$oid": "6b2534725d97ba7ef4c1c711"
   },
   "title": "Californication",
   "input_title": "Californication",
@@ -188,11 +261,15 @@
   "poster": "/jPqOY8cq9KXQN4bD7zJGHCNvcb4.jpg",
   "id": "1215",
   "rate": 7.6,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f123d2f1fbbbb2072756"
+    "$oid": "6b2534585d97ba7ef4c1c659"
   },
   "title": "Chernobyl",
   "input_title": "Chernobyl",
@@ -200,47 +277,61 @@
   "poster": "/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
   "id": "87108",
   "rate": 8.7,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f141d2f1fbbbb2072802"
+    "$oid": "6b2534715d97ba7ef4c1c705"
   },
   "title": "Chief of War",
   "input_title": "Chief of War",
   "date": "2025",
   "poster": "/8Mckh3qJRTzXTQNZtpb133RHmO4.jpg",
   "id": "196890",
-  "rate": 7.3,
+  "rate": 7.4,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f123d2f1fbbbb2072758"
+    "$oid": "6b2534585d97ba7ef4c1c65b"
   },
   "title": "Cobra Kai",
   "input_title": "Cobra Kai",
   "date": "2018",
-  "poster": "/6POBWybSBDBKjSs1VAQcnQC1qyt.jpg",
+  "poster": "/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
   "id": "77169",
   "rate": 8.2,
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13bd2f1fbbbb20727dc"
+    "$oid": "6b25346b5d97ba7ef4c1c6df"
   },
   "title": "Conversations with a Killer: The Jeffrey Dahmer Tapes",
   "input_title": "Conversations with a Killer: The Jeffrey Dahmer Tapes",
   "date": "2022",
   "poster": "/hsdNCScC2rk23fLuHNNgBXtI891.jpg",
   "id": "209167",
-  "rate": 7.8,
+  "rate": 7.7,
+  "genres": [
+    "Documentary",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13bd2f1fbbbb20727e0"
+    "$oid": "6b25346c5d97ba7ef4c1c6e3"
   },
   "title": "Conversations with a Killer: The John Wayne Gacy Tapes",
   "input_title": "Conversations with a Killer: The John Wayne Gacy Tapes",
@@ -248,23 +339,30 @@
   "poster": "/dSwfINzvtVJZYy1L7fsrRfOetAm.jpg",
   "id": "197248",
   "rate": 7.4,
+  "genres": [
+    "Documentary"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13bd2f1fbbbb20727de"
+    "$oid": "6b25346b5d97ba7ef4c1c6e1"
   },
   "title": "Conversations with a Killer: The Ted Bundy Tapes",
   "input_title": "Conversations with a Killer: The Ted Bundy Tapes",
   "date": "2019",
   "poster": "/4N6ESz7e88292owYSOYn3Bq3x4q.jpg",
   "id": "85833",
-  "rate": 7.4,
+  "rate": 7.5,
+  "genres": [
+    "Documentary",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13cd2f1fbbbb20727e2"
+    "$oid": "6b25346c5d97ba7ef4c1c6e5"
   },
   "title": "DAHMER - Monster: The Jeffrey Dahmer Story",
   "input_title": "DAHMER - Monster: The Jeffrey Dahmer Story",
@@ -272,35 +370,47 @@
   "poster": "/f2PVrphK0u81ES256lw3oAZuF3x.jpg",
   "id": "113988",
   "rate": 8,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f124d2f1fbbbb207275c"
+    "$oid": "6b2534595d97ba7ef4c1c65f"
   },
   "title": "Da Vinci's Demons",
   "input_title": "Da Vinci's Demons",
   "date": "2013",
   "poster": "/sR8m3EUxmRJi4S9u5sfBDRLce1Z.jpg",
   "id": "40293",
-  "rate": 7.5,
+  "rate": 7.6,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f124d2f1fbbbb207275a"
+    "$oid": "6b2534595d97ba7ef4c1c65d"
   },
   "title": "Dark",
   "input_title": "Dark",
   "date": "2017",
-  "poster": "/7CFCzWIZZcnxHke3yAQiGPWXHwF.jpg",
+  "poster": "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
   "id": "70523",
   "rate": 8.4,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f124d2f1fbbbb207275e"
+    "$oid": "6b25345a5d97ba7ef4c1c661"
   },
   "title": "Deadwood",
   "input_title": "Deadwood",
@@ -308,11 +418,16 @@
   "poster": "/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg",
   "id": "1406",
   "rate": 8.1,
+  "genres": [
+    "Western",
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f137d2f1fbbbb20727c6"
+    "$oid": "6b2534685d97ba7ef4c1c6c9"
   },
   "title": "Death's Game",
   "input_title": "Death's Game",
@@ -320,23 +435,31 @@
   "poster": "/ecM5MY9g2mF6x5SrB2QWOYkcH98.jpg",
   "id": "218230",
   "rate": 8.4,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ad2f1fbbbb20727da"
+    "$oid": "6b25346b5d97ba7ef4c1c6dd"
   },
   "title": "Dexter",
   "input_title": "Dexter",
   "date": "2006",
-  "poster": "/q8dWfc4JwQuv3HayIZeO84jAXED.jpg",
+  "poster": "/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
   "id": "1405",
   "rate": 8.2,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13dd2f1fbbbb20727ea"
+    "$oid": "6b25346d5d97ba7ef4c1c6ed"
   },
   "title": "Dexter: New Blood",
   "input_title": "Dexter: New Blood",
@@ -344,59 +467,78 @@
   "poster": "/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
   "id": "131927",
   "rate": 7.9,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ed2f1fbbbb20727f4"
+    "$oid": "6b25346e5d97ba7ef4c1c6f7"
   },
   "title": "Dexter: Resurrection",
   "input_title": "Dexter: Resurrection",
   "date": "2025",
-  "poster": "/hIawSocuwqgNeRf3JuKuxgMHmSC.jpg",
+  "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
   "id": "259909",
   "rate": 8.5,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f138d2f1fbbbb20727ca"
+    "$oid": "6b2534695d97ba7ef4c1c6cd"
   },
   "title": "Doctor Who",
   "input_title": "Doctor Who",
-  "date": "2005",
-  "poster": "/w8enSKCf6Zm0topeQ2XPccDqsqp.jpg",
-  "id": "57243",
-  "rate": 7.6,
+  "date": "1963",
+  "poster": "/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg",
+  "id": "121",
+  "rate": 7.9,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f139d2f1fbbbb20727d2"
+    "$oid": "6b25346a5d97ba7ef4c1c6d5"
   },
   "title": "Euphoria",
   "input_title": "Euphoria",
   "date": "2019",
-  "poster": "/3Q0hd3heuWwDWpwcDkhQOA6TYWI.jpg",
+  "poster": "/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
   "id": "85552",
   "rate": 8.3,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f139d2f1fbbbb20727d4"
+    "$oid": "6b25346a5d97ba7ef4c1c6d7"
   },
   "title": "FROM",
   "input_title": "From",
   "date": "2022",
-  "poster": "/cjXLrg4R7FRPFafvuQ3SSznQOd9.jpg",
+  "poster": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
   "id": "124364",
-  "rate": 8.2,
+  "rate": 8.5,
+  "genres": [
+    "Mystery",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f125d2f1fbbbb2072764"
+    "$oid": "6b25345a5d97ba7ef4c1c667"
   },
   "title": "Fallout",
   "input_title": "Fallout",
@@ -404,11 +546,14 @@
   "poster": "/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
   "id": "106379",
   "rate": 8.1,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f125d2f1fbbbb2072762"
+    "$oid": "6b25345a5d97ba7ef4c1c665"
   },
   "title": "Family Guy",
   "input_title": "Family Guy",
@@ -416,23 +561,31 @@
   "poster": "/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
   "id": "1434",
   "rate": 7.4,
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f138d2f1fbbbb20727cc"
+    "$oid": "6b2534695d97ba7ef4c1c6cf"
   },
   "title": "Fleabag",
   "input_title": "Fleabag",
   "date": "2016",
-  "poster": "/27vEYsRKa3eAniwmoccOoluEXQ1.jpg",
+  "poster": "/vFn0nLPcIggPH5LTWWaJ2hcsGlc.jpg",
   "id": "67070",
   "rate": 8.3,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f138d2f1fbbbb20727c8"
+    "$oid": "6b2534685d97ba7ef4c1c6cb"
   },
   "title": "Friends",
   "input_title": "Friends",
@@ -440,11 +593,14 @@
   "poster": "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
   "id": "1668",
   "rate": 8.4,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f125d2f1fbbbb2072766"
+    "$oid": "6b25345b5d97ba7ef4c1c669"
   },
   "title": "Game of Thrones",
   "input_title": "Game of Thrones",
@@ -452,11 +608,14 @@
   "poster": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
   "id": "1399",
   "rate": 8.5,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f126d2f1fbbbb207276a"
+    "$oid": "6b25345b5d97ba7ef4c1c66d"
   },
   "title": "Good Girls",
   "input_title": "Good Girls",
@@ -464,23 +623,31 @@
   "poster": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
   "id": "71715",
   "rate": 7.8,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f126d2f1fbbbb2072768"
+    "$oid": "6b25345b5d97ba7ef4c1c66b"
   },
   "title": "Good Omens",
   "input_title": "Good Omens",
   "date": "2019",
-  "poster": "/omgCpyBV5sUT8AkeIcEwdPPgKZC.jpg",
+  "poster": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
   "id": "71915",
   "rate": 8,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f127d2f1fbbbb207276c"
+    "$oid": "6b25345b5d97ba7ef4c1c66f"
   },
   "title": "Hannibal",
   "input_title": "Hannibal",
@@ -488,11 +655,15 @@
   "poster": "/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg",
   "id": "40008",
   "rate": 8.3,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f127d2f1fbbbb2072770"
+    "$oid": "6b25345c5d97ba7ef4c1c673"
   },
   "title": "Hell on Wheels",
   "input_title": "Hell on Wheels",
@@ -500,11 +671,15 @@
   "poster": "/ckC9pL9yeYpOoK5aJ7GbYYWheK7.jpg",
   "id": "1401",
   "rate": 7.6,
+  "genres": [
+    "Drama",
+    "Western"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f128d2f1fbbbb2072772"
+    "$oid": "6b25345c5d97ba7ef4c1c675"
   },
   "title": "Hellbound",
   "input_title": "Hellbound",
@@ -512,11 +687,15 @@
   "poster": "/5NYdSAnDVIXePrSG2dznHdiibMk.jpg",
   "id": "106651",
   "rate": 7.3,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13dd2f1fbbbb20727e8"
+    "$oid": "6b25346d5d97ba7ef4c1c6eb"
   },
   "title": "House",
   "input_title": "House M.D.",
@@ -524,23 +703,29 @@
   "poster": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
   "id": "1408",
   "rate": 8.6,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13cd2f1fbbbb20727e6"
+    "$oid": "6b25346c5d97ba7ef4c1c6e9"
   },
   "title": "House of the Dragon",
   "input_title": "House of the Dragon",
   "date": "2022",
-  "poster": "/7QMsOTMUswlwxJP0rTTZfmz2tX2.jpg",
+  "poster": "/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
   "id": "94997",
-  "rate": 8.3,
+  "rate": 8.4,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f128d2f1fbbbb2072774"
+    "$oid": "6b25345d5d97ba7ef4c1c677"
   },
   "title": "How I Met Your Mother",
   "input_title": "How I Met Your Mother",
@@ -548,23 +733,29 @@
   "poster": "/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
   "id": "1100",
   "rate": 8.1,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f139d2f1fbbbb20727d0"
+    "$oid": "6b2534695d97ba7ef4c1c6d3"
   },
   "title": "Lawmen: Bass Reeves",
   "input_title": "Lawmen: Bass Reeves",
   "date": "2023",
   "poster": "/94OpFcIZ3ZExqyJgrYafo41tZSt.jpg",
   "id": "157732",
-  "rate": 7.1,
+  "rate": 7,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f128d2f1fbbbb2072776"
+    "$oid": "6b25345d5d97ba7ef4c1c679"
   },
   "title": "Loki",
   "input_title": "Loki",
@@ -572,35 +763,46 @@
   "poster": "/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
   "id": "84958",
   "rate": 8.2,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13fd2f1fbbbb20727f6"
+    "$oid": "6b25346f5d97ba7ef4c1c6f9"
   },
   "title": "Lost",
   "input_title": "Lost",
   "date": "2004",
   "poster": "/og6S0aTZU6YUJAbqxeKjCa3kY1E.jpg",
   "id": "4607",
-  "rate": 7.9,
+  "rate": 8,
+  "genres": [
+    "Mystery",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f140d2f1fbbbb20727fc"
+    "$oid": "6b2534705d97ba7ef4c1c6ff"
   },
-  "title": "Love Death Match",
+  "title": "Love & Death",
   "input_title": "Love and Death",
   "date": "2023",
-  "poster": "/k2e0rLok09uv7HcAhyiHDSvp63e.jpg",
-  "id": "309391",
-  "rate": 0,
+  "poster": "/8WchbT0UPQeo3PZ6G01fhccYaQB.jpg",
+  "id": "124800",
+  "rate": 7.8,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f128d2f1fbbbb2072778"
+    "$oid": "6b25345d5d97ba7ef4c1c67b"
   },
   "title": "Lucifer",
   "input_title": "Lucifer",
@@ -608,35 +810,45 @@
   "poster": "/ekZobS8isE6mA53RAiGDG93hBxL.jpg",
   "id": "63174",
   "rate": 8.4,
+  "genres": [
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ad2f1fbbbb2072784"
+    "$oid": "6b25345f5d97ba7ef4c1c687"
   },
   "title": "MINDHUNTER",
   "input_title": "Mindhunter",
   "date": "2017",
   "poster": "/fbKE87mojpIETWepSbD5Qt741fp.jpg",
   "id": "67744",
-  "rate": 8.1,
+  "rate": 8.2,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f129d2f1fbbbb207277e"
+    "$oid": "6b25345e5d97ba7ef4c1c681"
   },
   "title": "Mad Men",
   "input_title": "Mad Men",
   "date": "2007",
-  "poster": "/7v8iCNzKFpdlrCMcqCoJyn74Nsa.jpg",
+  "poster": "/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
   "id": "1104",
   "rate": 8.1,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f129d2f1fbbbb207277c"
+    "$oid": "6b25345e5d97ba7ef4c1c67f"
   },
   "title": "Maid",
   "input_title": "Maid",
@@ -644,47 +856,60 @@
   "poster": "/4brWcSXdH31BZUTtRTHj2BYFe6M.jpg",
   "id": "111141",
   "rate": 8,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f143d2f1fbbbb2072808"
+    "$oid": "6b2534715d97ba7ef4c1c70b"
   },
   "title": "Malcolm in the Middle",
   "input_title": "Malcolm in the Middle",
   "date": "2000",
-  "poster": "/uftxEWbn3OSykTy4DX4BrdVeiuv.jpg",
+  "poster": "/ckLLIsNy3Z0Go1PYHA2PHzVymUA.jpg",
   "id": "2004",
   "rate": 8.5,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ed2f1fbbbb2072792"
+    "$oid": "6b2534615d97ba7ef4c1c695"
   },
   "title": "Marvel's The Punisher",
   "input_title": "Punisher",
   "date": "2017",
   "poster": "/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
   "id": "67178",
-  "rate": 8.1,
+  "rate": 8.2,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f144d2f1fbbbb2072810"
+    "$oid": "6b2534735d97ba7ef4c1c713"
   },
   "title": "Modern Family",
   "input_title": "Modern Family",
   "date": "2009",
-  "poster": "/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+  "poster": "/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg",
   "id": "1421",
   "rate": 7.9,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ad2f1fbbbb2072780"
+    "$oid": "6b25345e5d97ba7ef4c1c683"
   },
   "title": "Money Heist",
   "input_title": "Money Heist",
@@ -692,23 +917,31 @@
   "poster": "/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
   "id": "71446",
   "rate": 8.2,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f141d2f1fbbbb2072800"
+    "$oid": "6b2534705d97ba7ef4c1c703"
   },
   "title": "Monster: The Ed Gein Story",
   "input_title": "Monster: The Ed Gein Story",
   "date": "2025",
   "poster": "/iDHzRALtZCzHVmx7uyjTTKvMAPB.jpg",
   "id": "286801",
-  "rate": 7.2,
+  "rate": 7.3,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13cd2f1fbbbb20727e4"
+    "$oid": "6b25346c5d97ba7ef4c1c6e7"
   },
   "title": "Monsters: The Lyle and Erik Menendez Story",
   "input_title": "Monsters: The Lyle and Erik Menendez Story",
@@ -716,11 +949,15 @@
   "poster": "/x9YC2rpXHUFMqI1hCekKDm9UE4w.jpg",
   "id": "225634",
   "rate": 7.6,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12bd2f1fbbbb2072786"
+    "$oid": "6b25345f5d97ba7ef4c1c689"
   },
   "title": "Mr. Robot",
   "input_title": "Mr. Robot",
@@ -728,11 +965,15 @@
   "poster": "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
   "id": "62560",
   "rate": 8.3,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12cd2f1fbbbb207278c"
+    "$oid": "6b2534605d97ba7ef4c1c68f"
   },
   "title": "Orange Is the New Black",
   "input_title": "Orange is the new Black",
@@ -740,11 +981,16 @@
   "poster": "/ekaa7YjGPTkFLcPhwWXTnARuCEU.jpg",
   "id": "1424",
   "rate": 7.6,
+  "genres": [
+    "Drama",
+    "Comedy",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12bd2f1fbbbb207278a"
+    "$oid": "6b2534605d97ba7ef4c1c68d"
   },
   "title": "Ozark",
   "input_title": "Ozark",
@@ -752,11 +998,15 @@
   "poster": "/pCGyPVrI9Fzw6rE1Pvi4BIXF6ET.jpg",
   "id": "69740",
   "rate": 8.2,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12dd2f1fbbbb2072790"
+    "$oid": "6b2534615d97ba7ef4c1c693"
   },
   "title": "Peaky Blinders",
   "input_title": "Peaky Blinders",
@@ -764,11 +1014,15 @@
   "poster": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
   "id": "60574",
   "rate": 8.5,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f144d2f1fbbbb2072812"
+    "$oid": "6b2534735d97ba7ef4c1c715"
   },
   "title": "Pluribus",
   "input_title": "Pluribus",
@@ -776,11 +1030,14 @@
   "poster": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
   "id": "225171",
   "rate": 7.9,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ed2f1fbbbb2072794"
+    "$oid": "6b2534615d97ba7ef4c1c697"
   },
   "title": "Prison Break",
   "input_title": "Prison Break",
@@ -788,35 +1045,47 @@
   "poster": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
   "id": "2288",
   "rate": 8.1,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ed2f1fbbbb2072796"
+    "$oid": "6b2534615d97ba7ef4c1c699"
   },
   "title": "Rick and Morty",
   "input_title": "Rick and Morty",
   "date": "2013",
-  "poster": "/WGRQ8FpjkDTzivQJ43t94bOuY0.jpg",
+  "poster": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
   "id": "60625",
   "rate": 8.7,
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ed2f1fbbbb2072798"
+    "$oid": "6b2534625d97ba7ef4c1c69b"
   },
   "title": "Sausage Party: Foodtopia",
   "input_title": "Sausage party: Foodtopia",
   "date": "2024",
   "poster": "/cPLk5uvh0Am0UQlxRP4xqNcVQD3.jpg",
   "id": "213249",
-  "rate": 6.8,
+  "rate": 6.7,
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f130d2f1fbbbb20727a2"
+    "$oid": "6b2534635d97ba7ef4c1c6a5"
   },
   "title": "See",
   "input_title": "See",
@@ -824,11 +1093,14 @@
   "poster": "/lKDIhc9FQibDiBQ57n3ELfZCyZg.jpg",
   "id": "80752",
   "rate": 8.1,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12fd2f1fbbbb207279e"
+    "$oid": "6b2534635d97ba7ef4c1c6a1"
   },
   "title": "Severance",
   "input_title": "Severance",
@@ -836,23 +1108,31 @@
   "poster": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
   "id": "95396",
   "rate": 8.4,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f131d2f1fbbbb20727a6"
+    "$oid": "6b2534645d97ba7ef4c1c6a9"
   },
   "title": "Shameless",
   "input_title": "Shameless",
   "date": "2011",
-  "poster": "/ifo31fMWLmyOVpdak9K0kY4jldQ.jpg",
+  "poster": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
   "id": "34307",
   "rate": 8.2,
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f132d2f1fbbbb20727aa"
+    "$oid": "6b2534645d97ba7ef4c1c6ad"
   },
   "title": "Sherlock",
   "input_title": "Sherlock",
@@ -860,11 +1140,16 @@
   "poster": "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
   "id": "19885",
   "rate": 8.5,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f140d2f1fbbbb20727fa"
+    "$oid": "6b25346f5d97ba7ef4c1c6fd"
   },
   "title": "Shrinking",
   "input_title": "Shrinking",
@@ -872,59 +1157,78 @@
   "poster": "/zEFKMNPBKq6JG7uuDkzTQ9WwErn.jpg",
   "id": "136311",
   "rate": 7.8,
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ad2f1fbbbb20727d6"
+    "$oid": "6b25346a5d97ba7ef4c1c6d9"
   },
   "title": "Silo",
   "input_title": "Silo",
   "date": "2023",
-  "poster": "/c2OijvbFEXBW1onbzuvENr4CGQB.jpg",
+  "poster": "/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
   "id": "125988",
-  "rate": 8.1,
+  "rate": 8.2,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12fd2f1fbbbb207279a"
+    "$oid": "6b2534625d97ba7ef4c1c69d"
   },
   "title": "Solar Opposites",
   "input_title": "Solar Opposites",
   "date": "2020",
-  "poster": "/m431Q9FgkilJGxBnXSot4Gy87b2.jpg",
+  "poster": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
   "id": "97645",
   "rate": 7.8,
+  "genres": [
+    "Comedy",
+    "Animation"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f136d2f1fbbbb20727c4"
+    "$oid": "6b2534685d97ba7ef4c1c6c7"
   },
   "title": "Sons of Anarchy",
   "input_title": "Sons of Anarchy",
   "date": "2008",
-  "poster": "/kiy8BHtIHAslh81rvFcZ4wbNGdY.jpg",
+  "poster": "/yPLkf4EiCkR0NOvMfmpHMA2zfN3.jpg",
   "id": "1409",
   "rate": 8.4,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f130d2f1fbbbb20727a0"
+    "$oid": "6b2534635d97ba7ef4c1c6a3"
   },
   "title": "South Park",
   "input_title": "South Park",
   "date": "1997",
-  "poster": "/1CGwZCFX2qerXaXQJJUB3qUvxq7.jpg",
+  "poster": "/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
   "id": "2190",
   "rate": 8.3,
+  "genres": [
+    "Comedy",
+    "Animation"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13dd2f1fbbbb20727ec"
+    "$oid": "6b25346d5d97ba7ef4c1c6ef"
   },
   "title": "Space Force",
   "input_title": "Space Force",
@@ -932,35 +1236,46 @@
   "poster": "/zgu3p4NvisS8CI68cUfBKbvAvu8.jpg",
   "id": "85922",
   "rate": 6.5,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f131d2f1fbbbb20727a4"
+    "$oid": "6b2534635d97ba7ef4c1c6a7"
   },
   "title": "Squid Game",
   "input_title": "Squid Game",
   "date": "2021",
   "poster": "/1QdXdRYfktUSONkl1oD5gc6Be0s.jpg",
   "id": "93405",
-  "rate": 7.9,
+  "rate": 7.8,
+  "genres": [
+    "Mystery",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f131d2f1fbbbb20727a8"
+    "$oid": "6b2534645d97ba7ef4c1c6ab"
   },
   "title": "Stranger Things",
   "input_title": "Stranger Things",
   "date": "2016",
   "poster": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
   "id": "66732",
-  "rate": 8.6,
+  "rate": 8.5,
+  "genres": [
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f143d2f1fbbbb207280a"
+    "$oid": "6b2534725d97ba7ef4c1c70d"
   },
   "title": "Succession",
   "input_title": "Succession",
@@ -968,11 +1283,15 @@
   "poster": "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
   "id": "76331",
   "rate": 8.3,
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f132d2f1fbbbb20727ac"
+    "$oid": "6b2534645d97ba7ef4c1c6af"
   },
   "title": "That '70s Show",
   "input_title": "That 70s show",
@@ -980,23 +1299,32 @@
   "poster": "/laEZvTqM80UaplUaDSCCbWhlyEV.jpg",
   "id": "52",
   "rate": 7.9,
+  "genres": [
+    "Comedy",
+    "Family",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f136d2f1fbbbb20727c0"
+    "$oid": "6b2534675d97ba7ef4c1c6c3"
   },
   "title": "The 100",
   "input_title": "the 100",
   "date": "2014",
-  "poster": "/wcaDIAG1QdXQLRaj4vC1EFdBT2.jpg",
+  "poster": "/wHIMMLFsk32wIzDmawWkYVbxFCS.jpg",
   "id": "48866",
   "rate": 7.9,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f120d2f1fbbbb2072744"
+    "$oid": "6b2534565d97ba7ef4c1c647"
   },
   "title": "The Artful Dodger",
   "input_title": "The Artful Dodger",
@@ -1004,23 +1332,31 @@
   "poster": "/lcyax0pIH6vZWbho2hxsMTt9KpN.jpg",
   "id": "202208",
   "rate": 8.1,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f142d2f1fbbbb2072804"
+    "$oid": "6b2534715d97ba7ef4c1c707"
   },
   "title": "The Bear",
   "input_title": "The Bear",
   "date": "2022",
   "poster": "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
   "id": "136315",
-  "rate": 8.2,
+  "rate": 8.1,
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ed2f1fbbbb20727ee"
+    "$oid": "6b25346e5d97ba7ef4c1c6f1"
   },
   "title": "The Big Bang Theory",
   "input_title": "The Big Bang Theory",
@@ -1028,11 +1364,14 @@
   "poster": "/euKFiO5M125rpngFRBbSW83beeI.jpg",
   "id": "1418",
   "rate": 7.9,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f142d2f1fbbbb2072806"
+    "$oid": "6b2534715d97ba7ef4c1c709"
   },
   "title": "The Day of the Jackal",
   "input_title": "The Day of the Jackal",
@@ -1040,11 +1379,15 @@
   "poster": "/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
   "id": "222766",
   "rate": 8.2,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f124d2f1fbbbb2072760"
+    "$oid": "6b25345a5d97ba7ef4c1c663"
   },
   "title": "The End of the F***ing World",
   "input_title": "End of the f**king world",
@@ -1052,11 +1395,16 @@
   "poster": "/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
   "id": "74577",
   "rate": 8,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f127d2f1fbbbb207276e"
+    "$oid": "6b25345c5d97ba7ef4c1c671"
   },
   "title": "The Handmaid's Tale",
   "input_title": "Handmaids' tale",
@@ -1064,23 +1412,46 @@
   "poster": "/eGUT7j3n3rn5yGihlCgwUnD70HV.jpg",
   "id": "69478",
   "rate": 8.1,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f143d2f1fbbbb207280c"
+    "$oid": "6b2534735d97ba7ef4c1c717"
+  },
+  "title": "The Haunting of Hill House",
+  "input_title": "The Haunting of Hill House",
+  "date": "2018",
+  "poster": "/nWPZb800NCGiDPNGsKCfY0w44Z2.jpg",
+  "id": "72844",
+  "rate": 8.1,
+  "genres": [
+    "Mystery",
+    "Drama"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2534725d97ba7ef4c1c70f"
   },
   "title": "The Hunting Wives",
   "input_title": "The Hunting Wives",
   "date": "2025",
-  "poster": "/knR0tDKgFwsUMxe0MqZSWQYhwpL.jpg",
+  "poster": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
   "id": "244447",
   "rate": 6.9,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ad2f1fbbbb20727d8"
+    "$oid": "6b25346a5d97ba7ef4c1c6db"
   },
   "title": "The Last of Us",
   "input_title": "The Last of Us",
@@ -1088,23 +1459,27 @@
   "poster": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
   "id": "100088",
   "rate": 8.4,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f129d2f1fbbbb207277a"
+    "$oid": "6b25345d5d97ba7ef4c1c67d"
   },
   "title": "The Lord of the Rings: The Rings of Power",
   "input_title": "The Lord of the Rings: The Rings of Power",
   "date": "2022",
-  "poster": "/kf5Hz70tjNAHg4swGDzOr9BfoZ1.jpg",
+  "poster": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
   "id": "84773",
-  "rate": 7.3,
+  "rate": 7.2,
+  "genres": [],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12ad2f1fbbbb2072782"
+    "$oid": "6b25345f5d97ba7ef4c1c685"
   },
   "title": "The Mandalorian",
   "input_title": "Mandalorian",
@@ -1112,11 +1487,12 @@
   "poster": "/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
   "id": "82856",
   "rate": 8.4,
+  "genres": [],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12bd2f1fbbbb2072788"
+    "$oid": "6b25345f5d97ba7ef4c1c68b"
   },
   "title": "The Office",
   "input_title": "the Office",
@@ -1124,11 +1500,14 @@
   "poster": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
   "id": "2316",
   "rate": 8.6,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12dd2f1fbbbb207278e"
+    "$oid": "6b2534605d97ba7ef4c1c691"
   },
   "title": "The Penguin",
   "input_title": "the penguin",
@@ -1136,23 +1515,31 @@
   "poster": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
   "id": "194764",
   "rate": 8.4,
+  "genres": [
+    "Drama",
+    "Crime"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f12fd2f1fbbbb207279c"
+    "$oid": "6b2534625d97ba7ef4c1c69f"
   },
   "title": "The Simpsons",
   "input_title": "Simpsons",
   "date": "1989",
-  "poster": "/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg",
+  "poster": "/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
   "id": "456",
   "rate": 8,
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f138d2f1fbbbb20727ce"
+    "$oid": "6b2534695d97ba7ef4c1c6d1"
   },
   "title": "The Sopranos",
   "input_title": "The Sopranos",
@@ -1160,11 +1547,15 @@
   "poster": "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
   "id": "1398",
   "rate": 8.7,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f135d2f1fbbbb20727ba"
+    "$oid": "6b2534665d97ba7ef4c1c6bd"
   },
   "title": "The Walking Dead",
   "input_title": "Walking Dead",
@@ -1172,11 +1563,14 @@
   "poster": "/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
   "id": "1402",
   "rate": 8.1,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f134d2f1fbbbb20727b4"
+    "$oid": "6b2534655d97ba7ef4c1c6b7"
   },
   "title": "The Wire",
   "input_title": "Wire",
@@ -1184,11 +1578,15 @@
   "poster": "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
   "id": "1438",
   "rate": 8.6,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f134d2f1fbbbb20727b8"
+    "$oid": "6b2534665d97ba7ef4c1c6bb"
   },
   "title": "The Witcher",
   "input_title": "Witcher",
@@ -1196,11 +1594,12 @@
   "poster": "/AoGsDM02UVt0npBA8OvpDcZbaMi.jpg",
   "id": "71912",
   "rate": 7.9,
+  "genres": [],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f133d2f1fbbbb20727ae"
+    "$oid": "6b2534655d97ba7ef4c1c6b1"
   },
   "title": "True Detective",
   "input_title": "True Detective",
@@ -1208,11 +1607,15 @@
   "poster": "/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
   "id": "46648",
   "rate": 8.3,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f133d2f1fbbbb20727b0"
+    "$oid": "6b2534655d97ba7ef4c1c6b3"
   },
   "title": "Two and a Half Men",
   "input_title": "Two and a Half Men",
@@ -1220,11 +1623,14 @@
   "poster": "/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
   "id": "2691",
   "rate": 7.4,
+  "genres": [
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f133d2f1fbbbb20727b2"
+    "$oid": "6b2534655d97ba7ef4c1c6b5"
   },
   "title": "Vikings",
   "input_title": "Vikings",
@@ -1232,23 +1638,30 @@
   "poster": "/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg",
   "id": "44217",
   "rate": 8.1,
+  "genres": [
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f134d2f1fbbbb20727b6"
+    "$oid": "6b2534665d97ba7ef4c1c6b9"
   },
   "title": "Wednesday",
   "input_title": "Wednesday",
   "date": "2022",
-  "poster": "/36xXlhEpQqVVPuiZhfoQuaY4OlA.jpg",
+  "poster": "/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
   "id": "119051",
-  "rate": 8.4,
+  "rate": 8.3,
+  "genres": [
+    "Mystery",
+    "Comedy"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f135d2f1fbbbb20727bc"
+    "$oid": "6b2534675d97ba7ef4c1c6bf"
   },
   "title": "Westworld",
   "input_title": "Westworld",
@@ -1256,29 +1669,41 @@
   "poster": "/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
   "id": "63247",
   "rate": 8,
+  "genres": [
+    "Western"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f13ed2f1fbbbb20727f2"
+    "$oid": "6b25346e5d97ba7ef4c1c6f5"
   },
   "title": "Yellowstone",
   "input_title": "Yellowstone",
   "date": "2018",
-  "poster": "/s4QRRYc1V2e68Qy9Wel9MI8fhRP.jpg",
+  "poster": "/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
   "id": "73586",
   "rate": 8.3,
+  "genres": [
+    "Western",
+    "Drama"
+  ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6995f140d2f1fbbbb20727f8"
+    "$oid": "6b25346f5d97ba7ef4c1c6fb"
   },
   "title": "Young Sheldon",
   "input_title": "Young Sheldon",
   "date": "2017",
-  "poster": "/kidkbZRBGbsEIrX7pODRSKi9ipl.jpg",
+  "poster": "/42dEkEZRVy1x36JH2LP12k6c9A.jpg",
   "id": "71728",
   "rate": 8,
+  "genres": [
+    "Comedy",
+    "Family",
+    "Drama"
+  ],
   "__v": 0
 }]
