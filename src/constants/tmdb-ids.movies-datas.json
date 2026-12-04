@@ -1,6 +1,6 @@
 [{
   "_id": {
-    "$oid": "6b2533d05d97ba7ef4c1c329"
+    "$oid": "6b27e77a9e8b6a7dc4484e53"
   },
   "title": "(500) Days of Summer",
   "input_title": "500 Days of Summer",
@@ -17,7 +17,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fd5d97ba7ef4c1c477"
+    "$oid": "6b27e7b39e8b6a7dc4484fa1"
   },
   "title": "1917",
   "input_title": "1917",
@@ -34,7 +34,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fc5d97ba7ef4c1c46f"
+    "$oid": "6b27e7b19e8b6a7dc4484f99"
   },
   "title": "2001: A Space Odyssey",
   "input_title": "2001: A Space Odyssey",
@@ -51,7 +51,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534035d97ba7ef4c1c4a5"
+    "$oid": "6b27e7ba9e8b6a7dc4484fcf"
   },
   "title": "28 Years Later",
   "input_title": "28 Years Later",
@@ -68,7 +68,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340d5d97ba7ef4c1c4e9"
+    "$oid": "6b27e7c59e8b6a7dc4485013"
   },
   "title": "28 Years Later: The Bone Temple",
   "input_title": "28 Years Later The Bone Temple",
@@ -85,7 +85,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fc5d97ba7ef4c1c46b"
+    "$oid": "6b27e7b09e8b6a7dc4484f95"
   },
   "title": "3 Idiots",
   "input_title": "3 Idiots",
@@ -101,7 +101,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533cf5d97ba7ef4c1c327"
+    "$oid": "6b27e77a9e8b6a7dc4484e51"
   },
   "title": "300",
   "input_title": "300",
@@ -118,7 +118,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533cf5d97ba7ef4c1c325"
+    "$oid": "6b27e7799e8b6a7dc4484e4f"
   },
   "title": "9",
   "input_title": "9",
@@ -137,7 +137,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341c5d97ba7ef4c1c553"
+    "$oid": "6b27e7d79e8b6a7dc448507d"
   },
   "title": "A Bad Moms Christmas",
   "input_title": "A Bad Moms Christmas",
@@ -152,7 +152,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fd5d97ba7ef4c1c475"
+    "$oid": "6b27e7b29e8b6a7dc4484f9f"
   },
   "title": "A Clockwork Orange",
   "input_title": "A Clockwork Orange",
@@ -168,7 +168,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d05d97ba7ef4c1c32d"
+    "$oid": "6b27e77b9e8b6a7dc4484e57"
   },
   "title": "A Dangerous Method",
   "input_title": "A Dangerous Method",
@@ -183,7 +183,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ee5d97ba7ef4c1c401"
+    "$oid": "6b27e79f9e8b6a7dc4484f2b"
   },
   "title": "A Haunting in Venice",
   "input_title": "A Haunting in Venice",
@@ -200,7 +200,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d05d97ba7ef4c1c32b"
+    "$oid": "6b27e77a9e8b6a7dc4484e55"
   },
   "title": "A Man Called Otto",
   "input_title": "A Man Called Otto",
@@ -216,7 +216,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f15d97ba7ef4c1c41d"
+    "$oid": "6b27e7a39e8b6a7dc4484f47"
   },
   "title": "A Minecraft Movie",
   "input_title": "A Minecraft Movie",
@@ -234,7 +234,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ea5d97ba7ef4c1c3e1"
+    "$oid": "6b27e7989e8b6a7dc4484f0b"
   },
   "title": "Alien: Romulus",
   "input_title": "Alien Romulus",
@@ -250,7 +250,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d05d97ba7ef4c1c32f"
+    "$oid": "6b27e77b9e8b6a7dc4484e59"
   },
   "title": "All Quiet on the Western Front",
   "input_title": "All Quiet On The Western Front",
@@ -266,7 +266,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f25d97ba7ef4c1c421"
+    "$oid": "6b27e7a49e8b6a7dc4484f4b"
   },
   "title": "Alpha Dog",
   "input_title": "Alpha Dog",
@@ -283,7 +283,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340f5d97ba7ef4c1c4f7"
+    "$oid": "6b27e7c79e8b6a7dc4485021"
   },
   "title": "Alvin and the Chipmunks",
   "input_title": "Alvin and the Chipmunks",
@@ -301,7 +301,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534105d97ba7ef4c1c4fb"
+    "$oid": "6b27e7c89e8b6a7dc4485025"
   },
   "title": "Alvin and the Chipmunks: Chipwrecked",
   "input_title": "Alvin and the Chipmunks: The Chipwrecked",
@@ -320,7 +320,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534105d97ba7ef4c1c4fd"
+    "$oid": "6b27e7c89e8b6a7dc4485027"
   },
   "title": "Alvin and the Chipmunks: The Road Chip",
   "input_title": "Alvin and the Chipmunks: The Road Chip",
@@ -338,7 +338,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340f5d97ba7ef4c1c4f9"
+    "$oid": "6b27e7c89e8b6a7dc4485023"
   },
   "title": "Alvin and the Chipmunks: The Squeakquel",
   "input_title": "Alvin and the Chipmunks: The Squeakquel",
@@ -357,7 +357,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534375d97ba7ef4c1c615"
+    "$oid": "6b27e7f79e8b6a7dc448513f"
   },
   "title": "American History X",
   "input_title": "American History X",
@@ -372,7 +372,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d25d97ba7ef4c1c337"
+    "$oid": "6b27e77c9e8b6a7dc4484e61"
   },
   "title": "American Pie",
   "input_title": "American Pie",
@@ -388,7 +388,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d25d97ba7ef4c1c339"
+    "$oid": "6b27e77d9e8b6a7dc4484e63"
   },
   "title": "American Pie 2",
   "input_title": "American Pie 2",
@@ -404,7 +404,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d35d97ba7ef4c1c33d"
+    "$oid": "6b27e77d9e8b6a7dc4484e67"
   },
   "title": "American Reunion",
   "input_title": "American Reunion",
@@ -419,7 +419,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d25d97ba7ef4c1c33b"
+    "$oid": "6b27e77d9e8b6a7dc4484e65"
   },
   "title": "American Wedding",
   "input_title": "American Wedding",
@@ -435,7 +435,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f35d97ba7ef4c1c429"
+    "$oid": "6b27e7a59e8b6a7dc4484f53"
   },
   "title": "Aniara",
   "input_title": "Aniara",
@@ -451,7 +451,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534395d97ba7ef4c1c625"
+    "$oid": "6b27e7fa9e8b6a7dc448514f"
   },
   "title": "Anora",
   "input_title": "Anora",
@@ -468,7 +468,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d35d97ba7ef4c1c33f"
+    "$oid": "6b27e77e9e8b6a7dc4484e69"
   },
   "title": "Asteroid City",
   "input_title": "Asteroid City",
@@ -484,7 +484,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fb5d97ba7ef4c1c465"
+    "$oid": "6b27e7af9e8b6a7dc4484f8f"
   },
   "title": "Avengers: Endgame",
   "input_title": "Avengers: Endgame",
@@ -501,7 +501,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f75d97ba7ef4c1c445"
+    "$oid": "6b27e7aa9e8b6a7dc4484f6f"
   },
   "title": "Back to the Future",
   "input_title": "Back to the Future",
@@ -518,7 +518,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341b5d97ba7ef4c1c54b"
+    "$oid": "6b27e7d69e8b6a7dc4485075"
   },
   "title": "Back to the Future Part II",
   "input_title": "Back to the Future Part II",
@@ -535,7 +535,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341b5d97ba7ef4c1c54d"
+    "$oid": "6b27e7d79e8b6a7dc4485077"
   },
   "title": "Back to the Future Part III",
   "input_title": "Back to the Future Part III",
@@ -552,7 +552,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341b5d97ba7ef4c1c551"
+    "$oid": "6b27e7d79e8b6a7dc448507b"
   },
   "title": "Bad Moms",
   "input_title": "Bad Moms",
@@ -567,7 +567,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341c5d97ba7ef4c1c557"
+    "$oid": "6b27e7d89e8b6a7dc4485081"
   },
   "title": "Big Momma's House",
   "input_title": "Big Momma's House",
@@ -583,7 +583,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341c5d97ba7ef4c1c559"
+    "$oid": "6b27e7d89e8b6a7dc4485083"
   },
   "title": "Big Momma's House 2",
   "input_title": "Big Momma's House 2",
@@ -599,7 +599,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341c5d97ba7ef4c1c555"
+    "$oid": "6b27e7d89e8b6a7dc448507f"
   },
   "title": "Big Mommas: Like Father, Like Son",
   "input_title": "Big Mommas: Like Father, Like Son",
@@ -616,7 +616,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d35d97ba7ef4c1c343"
+    "$oid": "6b27e77e9e8b6a7dc4484e6d"
   },
   "title": "Black Swan",
   "input_title": "Black Swan",
@@ -633,7 +633,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d45d97ba7ef4c1c345"
+    "$oid": "6b27e77e9e8b6a7dc4484e6f"
   },
   "title": "Blade Runner 2049",
   "input_title": "Blade Runner 2049",
@@ -649,7 +649,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343b5d97ba7ef4c1c637"
+    "$oid": "6b27e7fd9e8b6a7dc4485161"
   },
   "title": "Blue Valentine",
   "input_title": "Blue Valentine",
@@ -665,7 +665,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e85d97ba7ef4c1c3d5"
+    "$oid": "6b27e7969e8b6a7dc4484eff"
   },
   "title": "Brothers",
   "input_title": "Brothers",
@@ -682,7 +682,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ee5d97ba7ef4c1c3ff"
+    "$oid": "6b27e79f9e8b6a7dc4484f29"
   },
   "title": "Cargo",
   "input_title": "Cargo",
@@ -699,7 +699,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341d5d97ba7ef4c1c55b"
+    "$oid": "6b27e7d99e8b6a7dc4485085"
   },
   "title": "Cars",
   "input_title": "Cars",
@@ -717,7 +717,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341d5d97ba7ef4c1c55d"
+    "$oid": "6b27e7d99e8b6a7dc4485087"
   },
   "title": "Cars 2",
   "input_title": "Cars 2",
@@ -735,12 +735,12 @@
 },
 {
   "_id": {
-    "$oid": "6b25341d5d97ba7ef4c1c55f"
+    "$oid": "6b27e7da9e8b6a7dc4485089"
   },
   "title": "Cars 3",
   "input_title": "Cars 3",
   "date": "2017",
-  "poster": "/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg",
+  "poster": "/fyy1nDC8wm553FCiBDojkJmKLCs.jpg",
   "id": "260514",
   "rate": 6.9,
   "genres": [
@@ -754,7 +754,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341e5d97ba7ef4c1c561"
+    "$oid": "6b27e7da9e8b6a7dc448508b"
   },
   "title": "Chicken Run",
   "input_title": "Chicken Run",
@@ -771,7 +771,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d45d97ba7ef4c1c347"
+    "$oid": "6b27e77f9e8b6a7dc4484e71"
   },
   "title": "Chicken Run: Dawn of the Nugget",
   "input_title": "Chicken Run Dawn of the Nugget",
@@ -789,7 +789,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ec5d97ba7ef4c1c3f7"
+    "$oid": "6b27e79d9e8b6a7dc4484f21"
   },
   "title": "Christiane F.",
   "input_title": "Christiane F.",
@@ -804,7 +804,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ea5d97ba7ef4c1c3e5"
+    "$oid": "6b27e7999e8b6a7dc4484f0f"
   },
   "title": "Chronicle",
   "input_title": "Chronicle",
@@ -821,7 +821,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f95d97ba7ef4c1c455"
+    "$oid": "6b27e7ad9e8b6a7dc4484f7f"
   },
   "title": "City Lights",
   "input_title": "City Lights",
@@ -838,7 +838,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d45d97ba7ef4c1c349"
+    "$oid": "6b27e77f9e8b6a7dc4484e73"
   },
   "title": "Cocaine Bear",
   "input_title": "Cocaine Bear",
@@ -855,7 +855,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fb5d97ba7ef4c1c463"
+    "$oid": "6b27e7af9e8b6a7dc4484f8d"
   },
   "title": "Coco",
   "input_title": "Coco",
@@ -873,7 +873,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f15d97ba7ef4c1c41b"
+    "$oid": "6b27e7a39e8b6a7dc4484f45"
   },
   "title": "Come and See",
   "input_title": "Come and See",
@@ -891,7 +891,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f45d97ba7ef4c1c42d"
+    "$oid": "6b27e7a69e8b6a7dc4484f57"
   },
   "title": "Compliance",
   "input_title": "Compliance",
@@ -907,7 +907,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534055d97ba7ef4c1c4af"
+    "$oid": "6b27e7bc9e8b6a7dc4484fd9"
   },
   "title": "Constantine",
   "input_title": "Constantine",
@@ -924,7 +924,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534385d97ba7ef4c1c61d"
+    "$oid": "6b27e7f99e8b6a7dc4485147"
   },
   "title": "Cowboys & Aliens",
   "input_title": "Cowboys and Aliens",
@@ -940,7 +940,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341e5d97ba7ef4c1c563"
+    "$oid": "6b27e7da9e8b6a7dc448508d"
   },
   "title": "Curious George",
   "input_title": "Curious George",
@@ -958,7 +958,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341e5d97ba7ef4c1c565"
+    "$oid": "6b27e7db9e8b6a7dc448508f"
   },
   "title": "Daddy's Home",
   "input_title": "Daddy's Home",
@@ -973,7 +973,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341f5d97ba7ef4c1c567"
+    "$oid": "6b27e7db9e8b6a7dc4485091"
   },
   "title": "Daddy's Home 2",
   "input_title": "Daddy's Home 2",
@@ -988,7 +988,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341f5d97ba7ef4c1c569"
+    "$oid": "6b27e7db9e8b6a7dc4485093"
   },
   "title": "Deadpool",
   "input_title": "Deadpool",
@@ -1005,7 +1005,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ef5d97ba7ef4c1c407"
+    "$oid": "6b27e7a09e8b6a7dc4484f31"
   },
   "title": "Deadpool & Wolverine",
   "input_title": "Deadpool and Wolverine",
@@ -1022,7 +1022,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341f5d97ba7ef4c1c56b"
+    "$oid": "6b27e7dc9e8b6a7dc4485095"
   },
   "title": "Deadpool 2",
   "input_title": "Deadpool 2",
@@ -1039,7 +1039,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341f5d97ba7ef4c1c56d"
+    "$oid": "6b27e7dc9e8b6a7dc4485097"
   },
   "title": "Despicable Me",
   "input_title": "Despicable Me",
@@ -1058,7 +1058,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534205d97ba7ef4c1c56f"
+    "$oid": "6b27e7dc9e8b6a7dc4485099"
   },
   "title": "Despicable Me 2",
   "input_title": "Despicable Me 2",
@@ -1076,7 +1076,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534205d97ba7ef4c1c571"
+    "$oid": "6b27e7dd9e8b6a7dc448509b"
   },
   "title": "Despicable Me 3",
   "input_title": "Despicable Me 3",
@@ -1095,7 +1095,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534205d97ba7ef4c1c573"
+    "$oid": "6b27e7dd9e8b6a7dc448509d"
   },
   "title": "Despicable Me 4",
   "input_title": "Despicable Me 4",
@@ -1114,7 +1114,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d45d97ba7ef4c1c34b"
+    "$oid": "6b27e77f9e8b6a7dc4484e75"
   },
   "title": "Detachment",
   "input_title": "Detachment",
@@ -1129,7 +1129,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340a5d97ba7ef4c1c4d1"
+    "$oid": "6b27e7c19e8b6a7dc4484ffb"
   },
   "title": "Die My Love",
   "input_title": "Die My Love",
@@ -1144,7 +1144,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d55d97ba7ef4c1c34d"
+    "$oid": "6b27e7809e8b6a7dc4484e77"
   },
   "title": "Django Unchained",
   "input_title": "Django Unchained",
@@ -1160,7 +1160,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ee5d97ba7ef4c1c403"
+    "$oid": "6b27e79f9e8b6a7dc4484f2d"
   },
   "title": "Dolittle",
   "input_title": "Dolittle",
@@ -1178,7 +1178,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d55d97ba7ef4c1c34f"
+    "$oid": "6b27e7809e8b6a7dc4484e79"
   },
   "title": "Donnie Darko",
   "input_title": "Donnie Darko",
@@ -1195,7 +1195,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340c5d97ba7ef4c1c4e5"
+    "$oid": "6b27e7c49e8b6a7dc448500f"
   },
   "title": "Dracula",
   "input_title": "Dracula A Love Tale",
@@ -1212,7 +1212,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534215d97ba7ef4c1c575"
+    "$oid": "6b27e7dd9e8b6a7dc448509f"
   },
   "title": "Dumb and Dumber",
   "input_title": "Dumb and Dumber",
@@ -1227,7 +1227,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534215d97ba7ef4c1c577"
+    "$oid": "6b27e7dd9e8b6a7dc44850a1"
   },
   "title": "Dumb and Dumber To",
   "input_title": "Dumb and Dumber To",
@@ -1242,7 +1242,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d55d97ba7ef4c1c351"
+    "$oid": "6b27e7809e8b6a7dc4484e7b"
   },
   "title": "Dune",
   "input_title": "Dune 1",
@@ -1258,7 +1258,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d65d97ba7ef4c1c353"
+    "$oid": "6b27e7819e8b6a7dc4484e7d"
   },
   "title": "Dune: Part Two",
   "input_title": "Dune: Part Two",
@@ -1274,7 +1274,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d65d97ba7ef4c1c355"
+    "$oid": "6b27e7819e8b6a7dc4484e7f"
   },
   "title": "Elemental",
   "input_title": "Elemental",
@@ -1292,7 +1292,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d75d97ba7ef4c1c359"
+    "$oid": "6b27e7829e8b6a7dc4484e83"
   },
   "title": "Eternal Sunshine of the Spotless Mind",
   "input_title": "Eternal Sunshine of the Spotless Mind",
@@ -1309,7 +1309,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340d5d97ba7ef4c1c4e7"
+    "$oid": "6b27e7c59e8b6a7dc4485011"
   },
   "title": "Eternity",
   "input_title": "Eternity",
@@ -1326,7 +1326,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d65d97ba7ef4c1c357"
+    "$oid": "6b27e7819e8b6a7dc4484e81"
   },
   "title": "Evil Dead",
   "input_title": "Evil Dead",
@@ -1341,7 +1341,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534175d97ba7ef4c1c531"
+    "$oid": "6b27e7d19e8b6a7dc448505b"
   },
   "title": "Fantastic Beasts and Where to Find Them",
   "input_title": "Fantastic Beasts and Where to Find Them",
@@ -1357,7 +1357,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534175d97ba7ef4c1c52f"
+    "$oid": "6b27e7d19e8b6a7dc4485059"
   },
   "title": "Fantastic Beasts: The Crimes of Grindelwald",
   "input_title": "Fantastic Beasts: The Crimes of Grindelwald",
@@ -1373,7 +1373,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534175d97ba7ef4c1c533"
+    "$oid": "6b27e7d29e8b6a7dc448505d"
   },
   "title": "Fantastic Beasts: The Secrets of Dumbledore",
   "input_title": "Fantastic The Secrets of Dumbledore",
@@ -1389,7 +1389,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534185d97ba7ef4c1c535"
+    "$oid": "6b27e7d29e8b6a7dc448505f"
   },
   "title": "Fifty Shades Darker",
   "input_title": "Fifty Shades Darker",
@@ -1405,7 +1405,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534185d97ba7ef4c1c539"
+    "$oid": "6b27e7d39e8b6a7dc4485063"
   },
   "title": "Fifty Shades Freed",
   "input_title": "Fifty Shades Freed",
@@ -1421,7 +1421,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534185d97ba7ef4c1c537"
+    "$oid": "6b27e7d29e8b6a7dc4485061"
   },
   "title": "Fifty Shades of Grey",
   "input_title": "Fifty Shades of Grey",
@@ -1438,7 +1438,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f05d97ba7ef4c1c413"
+    "$oid": "6b27e7a29e8b6a7dc4484f3d"
   },
   "title": "Fight Club",
   "input_title": "Fight Club",
@@ -1454,7 +1454,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534225d97ba7ef4c1c581"
+    "$oid": "6b27e7df9e8b6a7dc44850ab"
   },
   "title": "Final Destination",
   "input_title": "Final Destination",
@@ -1469,7 +1469,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534225d97ba7ef4c1c583"
+    "$oid": "6b27e7df9e8b6a7dc44850ad"
   },
   "title": "Final Destination 2",
   "input_title": "Final Destination 2",
@@ -1485,7 +1485,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534215d97ba7ef4c1c579"
+    "$oid": "6b27e7de9e8b6a7dc44850a3"
   },
   "title": "Final Destination 3",
   "input_title": "Final Destination 3",
@@ -1501,7 +1501,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534225d97ba7ef4c1c57d"
+    "$oid": "6b27e7de9e8b6a7dc44850a7"
   },
   "title": "Final Destination 5",
   "input_title": "Final Destination 5",
@@ -1517,7 +1517,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534215d97ba7ef4c1c57b"
+    "$oid": "6b27e7de9e8b6a7dc44850a5"
   },
   "title": "Final Destination Bloodlines",
   "input_title": "Final Destination Bloodlines",
@@ -1533,7 +1533,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ff5d97ba7ef4c1c485"
+    "$oid": "6b27e7b59e8b6a7dc4484faf"
   },
   "title": "Finding Nemo",
   "input_title": "Finding Nemo",
@@ -1550,14 +1550,14 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d75d97ba7ef4c1c35d"
+    "$oid": "6b27e7829e8b6a7dc4484e87"
   },
   "title": "Follow Me",
   "input_title": "Follow Me",
   "date": "2020",
   "poster": "/glwOyoD0Pzxzyb3l7nELEgjSjQ8.jpg",
   "id": "606625",
-  "rate": 6.1,
+  "rate": 6.2,
   "genres": [
     "Horror",
     "Thriller"
@@ -1566,7 +1566,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fe5d97ba7ef4c1c47f"
+    "$oid": "6b27e7b49e8b6a7dc4484fa9"
   },
   "title": "For a Few Dollars More",
   "input_title": "For a Few Dollars More",
@@ -1581,7 +1581,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f15d97ba7ef4c1c415"
+    "$oid": "6b27e7a29e8b6a7dc4484f3f"
   },
   "title": "Forrest Gump",
   "input_title": "Forrest Gump",
@@ -1598,7 +1598,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ea5d97ba7ef4c1c3e3"
+    "$oid": "6b27e7989e8b6a7dc4484f0d"
   },
   "title": "Friends: The Reunion",
   "input_title": "Friends The Reunion",
@@ -1614,7 +1614,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534175d97ba7ef4c1c52d"
+    "$oid": "6b27e7d19e8b6a7dc4485057"
   },
   "title": "Frozen",
   "input_title": "Frozen",
@@ -1632,7 +1632,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534165d97ba7ef4c1c52b"
+    "$oid": "6b27e7d09e8b6a7dc4485055"
   },
   "title": "Frozen II",
   "input_title": "Frozen II",
@@ -1651,7 +1651,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534235d97ba7ef4c1c585"
+    "$oid": "6b27e7e09e8b6a7dc44850af"
   },
   "title": "Garfield",
   "input_title": "Garfield",
@@ -1667,7 +1667,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534235d97ba7ef4c1c587"
+    "$oid": "6b27e7e09e8b6a7dc44850b1"
   },
   "title": "Garfield: A Tail of Two Kitties",
   "input_title": "Garfield: A Tail of Two Kitties",
@@ -1684,7 +1684,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d85d97ba7ef4c1c35f"
+    "$oid": "6b27e7829e8b6a7dc4484e89"
   },
   "title": "Girl, Interrupted",
   "input_title": "Girl Interrupted",
@@ -1699,7 +1699,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d85d97ba7ef4c1c363"
+    "$oid": "6b27e7839e8b6a7dc4484e8d"
   },
   "title": "Godzilla Minus One",
   "input_title": "Godzilla Minus One",
@@ -1716,7 +1716,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fb5d97ba7ef4c1c469"
+    "$oid": "6b27e7b09e8b6a7dc4484f93"
   },
   "title": "Good Will Hunting",
   "input_title": "Good Will Hunting",
@@ -1731,7 +1731,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f65d97ba7ef4c1c43f"
+    "$oid": "6b27e7a99e8b6a7dc4484f69"
   },
   "title": "GoodFellas",
   "input_title": "Goodfellas",
@@ -1747,14 +1747,14 @@
 },
 {
   "_id": {
-    "$oid": "6b2534095d97ba7ef4c1c4cf"
+    "$oid": "6b27e7c19e8b6a7dc4484ff9"
   },
   "title": "Grave of the Fireflies",
   "input_title": "Grave of the Fireflies",
   "date": "1988",
   "poster": "/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg",
   "id": "12477",
-  "rate": 8.5,
+  "rate": 8.4,
   "genres": [
     "Animation",
     "Drama",
@@ -1764,7 +1764,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fe5d97ba7ef4c1c47b"
+    "$oid": "6b27e7b39e8b6a7dc4484fa5"
   },
   "title": "Green Book",
   "input_title": "Green Book",
@@ -1781,7 +1781,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534235d97ba7ef4c1c589"
+    "$oid": "6b27e7e09e8b6a7dc44850b3"
   },
   "title": "Grown Ups",
   "input_title": "Grown Ups",
@@ -1796,7 +1796,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534245d97ba7ef4c1c58b"
+    "$oid": "6b27e7e09e8b6a7dc44850b5"
   },
   "title": "Grown Ups 2",
   "input_title": "Grown Ups 2",
@@ -1811,7 +1811,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d85d97ba7ef4c1c361"
+    "$oid": "6b27e7839e8b6a7dc4484e8b"
   },
   "title": "Guardians of the Galaxy Vol. 3",
   "input_title": "Guardians of the Galaxy Vol 3",
@@ -1828,7 +1828,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534005d97ba7ef4c1c48f"
+    "$oid": "6b27e7b79e8b6a7dc4484fb9"
   },
   "title": "Hacksaw Ridge",
   "input_title": "Hacksaw Ridge",
@@ -1845,7 +1845,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534245d97ba7ef4c1c58d"
+    "$oid": "6b27e7e19e8b6a7dc44850b7"
   },
   "title": "Happy Feet",
   "input_title": "Happy Feet",
@@ -1862,7 +1862,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534245d97ba7ef4c1c58f"
+    "$oid": "6b27e7e19e8b6a7dc44850b9"
   },
   "title": "Happy Feet Two",
   "input_title": "Happy Feet Two",
@@ -1879,7 +1879,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534245d97ba7ef4c1c591"
+    "$oid": "6b27e7e19e8b6a7dc44850bb"
   },
   "title": "Happy Gilmore",
   "input_title": "Happy Gilmore",
@@ -1894,14 +1894,14 @@
 },
 {
   "_id": {
-    "$oid": "6b2534375d97ba7ef4c1c617"
+    "$oid": "6b27e7f89e8b6a7dc4485141"
   },
   "title": "Happy Gilmore 2",
   "input_title": "Happy Gilmore 2",
   "date": "2025",
   "poster": "/E3dPHPJigkXwuiE0n1vzz0se8a.jpg",
   "id": "1263256",
-  "rate": 6.5,
+  "rate": 6.4,
   "genres": [
     "Comedy"
   ],
@@ -1909,7 +1909,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534125d97ba7ef4c1c50f"
+    "$oid": "6b27e7cb9e8b6a7dc4485039"
   },
   "title": "Harry Potter 20th Anniversary: Return to Hogwarts",
   "input_title": "Harry Potter 20th Anniversary: Return to Hogwarts",
@@ -1924,7 +1924,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534145d97ba7ef4c1c519"
+    "$oid": "6b27e7cd9e8b6a7dc4485043"
   },
   "title": "Harry Potter and the Chamber of Secrets",
   "input_title": "Harry Potter and the Chamber of Secrets",
@@ -1940,7 +1940,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534135d97ba7ef4c1c513"
+    "$oid": "6b27e7cc9e8b6a7dc448503d"
   },
   "title": "Harry Potter and the Deathly Hallows: Part 1",
   "input_title": "Harry Potter and the Deathly Hallows: Part 1",
@@ -1956,7 +1956,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534005d97ba7ef4c1c48b"
+    "$oid": "6b27e7b69e8b6a7dc4484fb5"
   },
   "title": "Harry Potter and the Deathly Hallows: Part 2",
   "input_title": "Harry Potter and the Deathly Hallows: Part 2",
@@ -1972,7 +1972,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534135d97ba7ef4c1c515"
+    "$oid": "6b27e7cc9e8b6a7dc448503f"
   },
   "title": "Harry Potter and the Goblet of Fire",
   "input_title": "Harry Potter and the Goblet of Fire",
@@ -1988,7 +1988,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534135d97ba7ef4c1c511"
+    "$oid": "6b27e7cc9e8b6a7dc448503b"
   },
   "title": "Harry Potter and the Half-Blood Prince",
   "input_title": "Harry Potter and the Half-Blood Prince",
@@ -2004,7 +2004,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534145d97ba7ef4c1c517"
+    "$oid": "6b27e7cd9e8b6a7dc4485041"
   },
   "title": "Harry Potter and the Order of the Phoenix",
   "input_title": "Harry Potter and the Order of Phoenix",
@@ -2020,7 +2020,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534145d97ba7ef4c1c51d"
+    "$oid": "6b27e7ce9e8b6a7dc4485047"
   },
   "title": "Harry Potter and the Philosopher's Stone",
   "input_title": "Harry Potter and the Sorcerer's Stone",
@@ -2036,7 +2036,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534145d97ba7ef4c1c51b"
+    "$oid": "6b27e7cd9e8b6a7dc4485045"
   },
   "title": "Harry Potter and the Prisoner of Azkaban",
   "input_title": "Harry Potter and the Prisoner of Azkaban",
@@ -2052,7 +2052,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534165d97ba7ef4c1c529"
+    "$oid": "6b27e7d09e8b6a7dc4485053"
   },
   "title": "Home Alone",
   "input_title": "Home Alone",
@@ -2068,7 +2068,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534165d97ba7ef4c1c527"
+    "$oid": "6b27e7cf9e8b6a7dc4485051"
   },
   "title": "Home Alone 2: Lost in New York",
   "input_title": "Home Alone 2: Lost in New York",
@@ -2085,7 +2085,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534255d97ba7ef4c1c593"
+    "$oid": "6b27e7e29e8b6a7dc44850bd"
   },
   "title": "Horrible Bosses",
   "input_title": "Horrible Bosses",
@@ -2101,7 +2101,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534255d97ba7ef4c1c595"
+    "$oid": "6b27e7e29e8b6a7dc44850bf"
   },
   "title": "Horrible Bosses 2",
   "input_title": "Horrible Bosses 2",
@@ -2116,7 +2116,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534365d97ba7ef4c1c611"
+    "$oid": "6b27e7f79e8b6a7dc448513b"
   },
   "title": "Hot Shots!",
   "input_title": "Hot Shots",
@@ -2133,7 +2133,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534375d97ba7ef4c1c613"
+    "$oid": "6b27e7f79e8b6a7dc448513d"
   },
   "title": "Hot Shots! Part Deux",
   "input_title": "Hot Shots Part Deux",
@@ -2150,7 +2150,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534165d97ba7ef4c1c525"
+    "$oid": "6b27e7cf9e8b6a7dc448504f"
   },
   "title": "Hotel Transylvania",
   "input_title": "Hotel Transylvania",
@@ -2168,7 +2168,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534155d97ba7ef4c1c521"
+    "$oid": "6b27e7ce9e8b6a7dc448504b"
   },
   "title": "Hotel Transylvania 2",
   "input_title": "Hotel Transylvania 2",
@@ -2186,7 +2186,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534155d97ba7ef4c1c523"
+    "$oid": "6b27e7cf9e8b6a7dc448504d"
   },
   "title": "Hotel Transylvania 3: Summer Vacation",
   "input_title": "Hotel Transylvania 3: Summer Vacation",
@@ -2204,7 +2204,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534155d97ba7ef4c1c51f"
+    "$oid": "6b27e7ce9e8b6a7dc4485049"
   },
   "title": "Hotel Transylvania: Transformania",
   "input_title": "Hotel Transylvania 4: Transformania",
@@ -2223,7 +2223,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534015d97ba7ef4c1c497"
+    "$oid": "6b27e7b89e8b6a7dc4484fc1"
   },
   "title": "How to Train Your Dragon",
   "input_title": "How to Train Your Dragon",
@@ -2241,7 +2241,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534095d97ba7ef4c1c4cd"
+    "$oid": "6b27e7c09e8b6a7dc4484ff7"
   },
   "title": "Hundreds of Beavers",
   "input_title": "Hundreds Of Beavers",
@@ -2257,7 +2257,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d95d97ba7ef4c1c369"
+    "$oid": "6b27e7849e8b6a7dc4484e93"
   },
   "title": "I Am Sam",
   "input_title": "I Am Sam",
@@ -2272,7 +2272,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534095d97ba7ef4c1c4cb"
+    "$oid": "6b27e7c09e8b6a7dc4484ff5"
   },
   "title": "I, Robot",
   "input_title": "I, Robot",
@@ -2288,7 +2288,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d95d97ba7ef4c1c367"
+    "$oid": "6b27e7849e8b6a7dc4484e91"
   },
   "title": "I.S.S.",
   "input_title": "I.S.S.",
@@ -2304,7 +2304,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534285d97ba7ef4c1c5ad"
+    "$oid": "6b27e7e69e8b6a7dc44850d7"
   },
   "title": "IT",
   "input_title": "It",
@@ -2321,7 +2321,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534285d97ba7ef4c1c5ab"
+    "$oid": "6b27e7e59e8b6a7dc44850d5"
   },
   "title": "IT Chapter Two",
   "input_title": "It Chapter Two",
@@ -2338,7 +2338,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534255d97ba7ef4c1c597"
+    "$oid": "6b27e7e29e8b6a7dc44850c1"
   },
   "title": "Ice Age",
   "input_title": "Ice Age",
@@ -2356,7 +2356,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534265d97ba7ef4c1c59f"
+    "$oid": "6b27e7e39e8b6a7dc44850c9"
   },
   "title": "Ice Age: Collision Course",
   "input_title": "Ice Age 5: Collision Course",
@@ -2375,7 +2375,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534265d97ba7ef4c1c59d"
+    "$oid": "6b27e7e39e8b6a7dc44850c7"
   },
   "title": "Ice Age: Continental Drift",
   "input_title": "Ice Age 4: Continental Drift",
@@ -2393,7 +2393,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534265d97ba7ef4c1c59b"
+    "$oid": "6b27e7e39e8b6a7dc44850c5"
   },
   "title": "Ice Age: Dawn of the Dinosaurs",
   "input_title": "Ice Age 3: Dawn of the Dinosaurs",
@@ -2411,7 +2411,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534265d97ba7ef4c1c599"
+    "$oid": "6b27e7e39e8b6a7dc44850c3"
   },
   "title": "Ice Age: The Meltdown",
   "input_title": "Ice Age 2: The Meltdown",
@@ -2429,7 +2429,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533eb5d97ba7ef4c1c3eb"
+    "$oid": "6b27e79b9e8b6a7dc4484f15"
   },
   "title": "In the Name of the King: A Dungeon Siege Tale",
   "input_title": "In The Name of The King: A Dungeon Siege Tale",
@@ -2446,7 +2446,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f65d97ba7ef4c1c43d"
+    "$oid": "6b27e7a99e8b6a7dc4484f67"
   },
   "title": "Inception",
   "input_title": "Inception",
@@ -2463,7 +2463,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534275d97ba7ef4c1c5a1"
+    "$oid": "6b27e7e49e8b6a7dc44850cb"
   },
   "title": "Incredibles 2",
   "input_title": "Incredibles 2",
@@ -2481,7 +2481,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fa5d97ba7ef4c1c461"
+    "$oid": "6b27e7af9e8b6a7dc4484f8b"
   },
   "title": "Inglourious Basterds",
   "input_title": "Inglourious Basterds",
@@ -2498,7 +2498,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ff5d97ba7ef4c1c487"
+    "$oid": "6b27e7b69e8b6a7dc4484fb1"
   },
   "title": "Inside Out",
   "input_title": "Inside Out",
@@ -2517,7 +2517,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534275d97ba7ef4c1c5a3"
+    "$oid": "6b27e7e49e8b6a7dc44850cd"
   },
   "title": "Inside Out 2",
   "input_title": "Inside Out 2",
@@ -2535,7 +2535,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534285d97ba7ef4c1c5a9"
+    "$oid": "6b27e7e59e8b6a7dc44850d3"
   },
   "title": "Insidious",
   "input_title": "Insidious",
@@ -2551,7 +2551,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534275d97ba7ef4c1c5a7"
+    "$oid": "6b27e7e59e8b6a7dc44850d1"
   },
   "title": "Insidious: Chapter 2",
   "input_title": "Insidious: Chapter 2",
@@ -2567,7 +2567,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534275d97ba7ef4c1c5a5"
+    "$oid": "6b27e7e49e8b6a7dc44850cf"
   },
   "title": "Insidious: The Last Key",
   "input_title": "Insidious: The Last Key",
@@ -2583,7 +2583,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d95d97ba7ef4c1c36b"
+    "$oid": "6b27e7849e8b6a7dc4484e95"
   },
   "title": "Insidious: The Red Door",
   "input_title": "Insidious The Red Door",
@@ -2599,7 +2599,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ec5d97ba7ef4c1c3f5"
+    "$oid": "6b27e79d9e8b6a7dc4484f1f"
   },
   "title": "Insomnia",
   "input_title": "Insomnia",
@@ -2616,7 +2616,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f65d97ba7ef4c1c441"
+    "$oid": "6b27e7aa9e8b6a7dc4484f6b"
   },
   "title": "Interstellar",
   "input_title": "Interstellar",
@@ -2633,7 +2633,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534295d97ba7ef4c1c5b1"
+    "$oid": "6b27e7e69e8b6a7dc44850db"
   },
   "title": "Jackass 2.5",
   "input_title": "Jackass 2.5",
@@ -2649,7 +2649,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534295d97ba7ef4c1c5b3"
+    "$oid": "6b27e7e79e8b6a7dc44850dd"
   },
   "title": "Jackass 3.5",
   "input_title": "Jackass 3.5",
@@ -2666,7 +2666,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342a5d97ba7ef4c1c5b7"
+    "$oid": "6b27e7e79e8b6a7dc44850e1"
   },
   "title": "Jackass 4.5",
   "input_title": "Jackass 4.5",
@@ -2683,7 +2683,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342a5d97ba7ef4c1c5b9"
+    "$oid": "6b27e7e89e8b6a7dc44850e3"
   },
   "title": "Jackass Forever",
   "input_title": "Jackass Forever",
@@ -2700,7 +2700,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534295d97ba7ef4c1c5b5"
+    "$oid": "6b27e7e79e8b6a7dc44850df"
   },
   "title": "Jackass Number Two",
   "input_title": "Jackass Number Two",
@@ -2717,7 +2717,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534285d97ba7ef4c1c5af"
+    "$oid": "6b27e7e69e8b6a7dc44850d9"
   },
   "title": "Jackass: The Movie",
   "input_title": "Jackass: The Movie",
@@ -2734,7 +2734,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ee5d97ba7ef4c1c405"
+    "$oid": "6b27e79f9e8b6a7dc4484f2f"
   },
   "title": "John and the Hole",
   "input_title": "John and the Hole",
@@ -2751,7 +2751,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533da5d97ba7ef4c1c36d"
+    "$oid": "6b27e7849e8b6a7dc4484e97"
   },
   "title": "Joker",
   "input_title": "Joker",
@@ -2768,7 +2768,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e95d97ba7ef4c1c3dd"
+    "$oid": "6b27e7979e8b6a7dc4484f07"
   },
   "title": "Joker: Folie à Deux",
   "input_title": "Joker Folie a Deux",
@@ -2785,7 +2785,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342a5d97ba7ef4c1c5bb"
+    "$oid": "6b27e7e89e8b6a7dc44850e5"
   },
   "title": "Jumanji",
   "input_title": "Jumanji",
@@ -2802,7 +2802,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342a5d97ba7ef4c1c5bd"
+    "$oid": "6b27e7e89e8b6a7dc44850e7"
   },
   "title": "Jumanji: The Next Level",
   "input_title": "Jumanji: The Next Level",
@@ -2819,7 +2819,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342b5d97ba7ef4c1c5bf"
+    "$oid": "6b27e7e89e8b6a7dc44850e9"
   },
   "title": "Jumanji: Welcome to the Jungle",
   "input_title": "Jumanji: Welcome to the Jungle",
@@ -2836,7 +2836,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ff5d97ba7ef4c1c483"
+    "$oid": "6b27e7b59e8b6a7dc4484fad"
   },
   "title": "Jurassic Park",
   "input_title": "Jurassic Park",
@@ -2852,7 +2852,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342c5d97ba7ef4c1c5c5"
+    "$oid": "6b27e7e99e8b6a7dc44850ef"
   },
   "title": "Jurassic World",
   "input_title": "Jurassic World",
@@ -2870,7 +2870,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342b5d97ba7ef4c1c5c1"
+    "$oid": "6b27e7e99e8b6a7dc44850eb"
   },
   "title": "Jurassic World Dominion",
   "input_title": "Jurassic World: Dominion",
@@ -2887,7 +2887,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342b5d97ba7ef4c1c5c3"
+    "$oid": "6b27e7e99e8b6a7dc44850ed"
   },
   "title": "Jurassic World: Fallen Kingdom",
   "input_title": "Jurassic World: Fallen Kingdom",
@@ -2904,7 +2904,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533da5d97ba7ef4c1c36f"
+    "$oid": "6b27e7859e8b6a7dc4484e99"
   },
   "title": "Kingdom of Heaven",
   "input_title": "Kingdom of Heaven",
@@ -2923,7 +2923,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342d5d97ba7ef4c1c5cd"
+    "$oid": "6b27e7eb9e8b6a7dc44850f7"
   },
   "title": "Kingsman: The Golden Circle",
   "input_title": "Kingsman: The Golden Circle",
@@ -2940,7 +2940,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342c5d97ba7ef4c1c5cb"
+    "$oid": "6b27e7eb9e8b6a7dc44850f5"
   },
   "title": "Kingsman: The Secret Service",
   "input_title": "Kingsman: The Secret Service",
@@ -2957,7 +2957,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534325d97ba7ef4c1c5f7"
+    "$oid": "6b27e7f29e8b6a7dc4485121"
   },
   "title": "Kronk's New Groove",
   "input_title": "kronk's New Groove",
@@ -2974,7 +2974,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342d5d97ba7ef4c1c5cf"
+    "$oid": "6b27e7ec9e8b6a7dc44850f9"
   },
   "title": "Kung Fu Panda",
   "input_title": "Kung Fu Panda",
@@ -2992,7 +2992,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342d5d97ba7ef4c1c5d1"
+    "$oid": "6b27e7ec9e8b6a7dc44850fb"
   },
   "title": "Kung Fu Panda 2",
   "input_title": "Kung Fu Panda 2",
@@ -3010,7 +3010,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342d5d97ba7ef4c1c5d3"
+    "$oid": "6b27e7ed9e8b6a7dc44850fd"
   },
   "title": "Kung Fu Panda 3",
   "input_title": "Kung Fu Panda 3",
@@ -3029,7 +3029,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342e5d97ba7ef4c1c5d5"
+    "$oid": "6b27e7ed9e8b6a7dc44850ff"
   },
   "title": "Kung Fu Panda 4",
   "input_title": "Kung Fu Panda 4",
@@ -3048,7 +3048,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f05d97ba7ef4c1c40d"
+    "$oid": "6b27e7a19e8b6a7dc4484f37"
   },
   "title": "Last Breath",
   "input_title": "Last Breath",
@@ -3064,7 +3064,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341a5d97ba7ef4c1c549"
+    "$oid": "6b27e7d69e8b6a7dc4485073"
   },
   "title": "Life of Pi",
   "input_title": "Life of PI",
@@ -3080,7 +3080,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f25d97ba7ef4c1c41f"
+    "$oid": "6b27e7a49e8b6a7dc4484f49"
   },
   "title": "Lilya 4-ever",
   "input_title": "Lilya 4-ever",
@@ -3096,7 +3096,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533da5d97ba7ef4c1c371"
+    "$oid": "6b27e7859e8b6a7dc4484e9b"
   },
   "title": "Limitless",
   "input_title": "Limitless",
@@ -3113,7 +3113,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534025d97ba7ef4c1c49b"
+    "$oid": "6b27e7b99e8b6a7dc4484fc5"
   },
   "title": "Logan",
   "input_title": "Logan",
@@ -3130,7 +3130,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533da5d97ba7ef4c1c373"
+    "$oid": "6b27e7859e8b6a7dc4484e9d"
   },
   "title": "Léon: The Professional",
   "input_title": "Leon The Professional",
@@ -3147,7 +3147,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533dc5d97ba7ef4c1c37d"
+    "$oid": "6b27e7879e8b6a7dc4484ea7"
   },
   "title": "M3GAN",
   "input_title": "M3GAN",
@@ -3163,7 +3163,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534005d97ba7ef4c1c48d"
+    "$oid": "6b27e7b79e8b6a7dc4484fb7"
   },
   "title": "Mad Max: Fury Road",
   "input_title": "Mad Max: Fury Road",
@@ -3180,7 +3180,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342e5d97ba7ef4c1c5d7"
+    "$oid": "6b27e7ed9e8b6a7dc4485101"
   },
   "title": "Madagascar",
   "input_title": "Madagascar",
@@ -3198,7 +3198,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342f5d97ba7ef4c1c5db"
+    "$oid": "6b27e7ee9e8b6a7dc4485105"
   },
   "title": "Madagascar 3: Europe's Most Wanted",
   "input_title": "Madagascar 3: Europe's Most Wanted",
@@ -3216,7 +3216,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342e5d97ba7ef4c1c5d9"
+    "$oid": "6b27e7ee9e8b6a7dc4485103"
   },
   "title": "Madagascar: Escape 2 Africa",
   "input_title": "Madagascar 2: Escape Africa",
@@ -3234,7 +3234,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533db5d97ba7ef4c1c377"
+    "$oid": "6b27e7869e8b6a7dc4484ea1"
   },
   "title": "Manchester by the Sea",
   "input_title": "Manchester By The Sea",
@@ -3249,7 +3249,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e85d97ba7ef4c1c3d1"
+    "$oid": "6b27e7959e8b6a7dc4484efb"
   },
   "title": "Mary and Max",
   "input_title": "Mary and Max",
@@ -3266,7 +3266,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f05d97ba7ef4c1c40f"
+    "$oid": "6b27e7a19e8b6a7dc4484f39"
   },
   "title": "Masculin Féminin",
   "input_title": "Masculin Feminin",
@@ -3282,7 +3282,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533dc5d97ba7ef4c1c37f"
+    "$oid": "6b27e7889e8b6a7dc4484ea9"
   },
   "title": "Mass",
   "input_title": "Mass",
@@ -3297,7 +3297,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340e5d97ba7ef4c1c4f3"
+    "$oid": "6b27e7c79e8b6a7dc448501d"
   },
   "title": "Maze Runner: The Death Cure",
   "input_title": "Maze Runner: The Death Cure",
@@ -3315,7 +3315,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340f5d97ba7ef4c1c4f5"
+    "$oid": "6b27e7c79e8b6a7dc448501f"
   },
   "title": "Maze Runner: The Scorch Trials",
   "input_title": "Maze Runner: The Scorch Trials",
@@ -3333,7 +3333,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342f5d97ba7ef4c1c5e1"
+    "$oid": "6b27e7ef9e8b6a7dc448510b"
   },
   "title": "Meg 2: The Trench",
   "input_title": "The Meg 2",
@@ -3350,7 +3350,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534315d97ba7ef4c1c5eb"
+    "$oid": "6b27e7f09e8b6a7dc4485115"
   },
   "title": "Megamind",
   "input_title": "Megamind",
@@ -3369,7 +3369,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ed5d97ba7ef4c1c3fd"
+    "$oid": "6b27e79e9e8b6a7dc4484f27"
   },
   "title": "Melancholia",
   "input_title": "Melancholia",
@@ -3385,7 +3385,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533db5d97ba7ef4c1c379"
+    "$oid": "6b27e7869e8b6a7dc4484ea3"
   },
   "title": "Memento",
   "input_title": "Memento",
@@ -3401,7 +3401,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e85d97ba7ef4c1c3d3"
+    "$oid": "6b27e7959e8b6a7dc4484efd"
   },
   "title": "Memoir of a Snail",
   "input_title": "Memoir of A Snail",
@@ -3418,7 +3418,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534305d97ba7ef4c1c5e7"
+    "$oid": "6b27e7f09e8b6a7dc4485111"
   },
   "title": "Men in Black",
   "input_title": "Men in Black",
@@ -3436,7 +3436,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534305d97ba7ef4c1c5e5"
+    "$oid": "6b27e7ef9e8b6a7dc448510f"
   },
   "title": "Men in Black 3",
   "input_title": "Men in Black 3",
@@ -3453,7 +3453,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534305d97ba7ef4c1c5e3"
+    "$oid": "6b27e7ef9e8b6a7dc448510d"
   },
   "title": "Men in Black II",
   "input_title": "Men in Black II",
@@ -3470,7 +3470,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534315d97ba7ef4c1c5e9"
+    "$oid": "6b27e7f09e8b6a7dc4485113"
   },
   "title": "Men in Black: International",
   "input_title": "Men in Black: International",
@@ -3488,7 +3488,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f05d97ba7ef4c1c411"
+    "$oid": "6b27e7a19e8b6a7dc4484f3b"
   },
   "title": "Mickey 17",
   "input_title": "Mickey 17",
@@ -3505,7 +3505,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534315d97ba7ef4c1c5ed"
+    "$oid": "6b27e7f19e8b6a7dc4485117"
   },
   "title": "Minions",
   "input_title": "Minions",
@@ -3523,7 +3523,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534395d97ba7ef4c1c623"
+    "$oid": "6b27e7fa9e8b6a7dc448514d"
   },
   "title": "Minions & Monsters",
   "input_title": "Minions and Monsters",
@@ -3542,7 +3542,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534315d97ba7ef4c1c5ef"
+    "$oid": "6b27e7f19e8b6a7dc4485119"
   },
   "title": "Minions: The Rise of Gru",
   "input_title": "Minions: The Rise of Gru",
@@ -3561,7 +3561,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f85d97ba7ef4c1c44f"
+    "$oid": "6b27e7ac9e8b6a7dc4484f79"
   },
   "title": "Modern Times",
   "input_title": "Modern Times",
@@ -3578,7 +3578,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534025d97ba7ef4c1c499"
+    "$oid": "6b27e7b89e8b6a7dc4484fc3"
   },
   "title": "Monsters, Inc.",
   "input_title": "Monsters, Inc.",
@@ -3596,7 +3596,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ef5d97ba7ef4c1c409"
+    "$oid": "6b27e7a09e8b6a7dc4484f33"
   },
   "title": "Monty Python and the Holy Grail",
   "input_title": "Monty Python and the Holy Grail",
@@ -3613,7 +3613,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533db5d97ba7ef4c1c37b"
+    "$oid": "6b27e7879e8b6a7dc4484ea5"
   },
   "title": "Mrs. Doubtfire",
   "input_title": "Mrs. Doubtfire",
@@ -3630,7 +3630,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343a5d97ba7ef4c1c631"
+    "$oid": "6b27e7fc9e8b6a7dc448515b"
   },
   "title": "Mulholland Drive",
   "input_title": "Mulholland Drive",
@@ -3647,7 +3647,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533dc5d97ba7ef4c1c381"
+    "$oid": "6b27e7889e8b6a7dc4484eab"
   },
   "title": "My Fault",
   "input_title": "My Fault",
@@ -3664,7 +3664,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ed5d97ba7ef4c1c3f9"
+    "$oid": "6b27e79e9e8b6a7dc4484f23"
   },
   "title": "Napoleon",
   "input_title": "Napoleon",
@@ -3681,7 +3681,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534325d97ba7ef4c1c5f1"
+    "$oid": "6b27e7f19e8b6a7dc448511b"
   },
   "title": "Neighbors",
   "input_title": "Neighbors",
@@ -3696,7 +3696,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534325d97ba7ef4c1c5f3"
+    "$oid": "6b27e7f29e8b6a7dc448511d"
   },
   "title": "Neighbors 2: Sorority Rising",
   "input_title": "Neighbors 2: Sorority Rising",
@@ -3711,7 +3711,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f25d97ba7ef4c1c425"
+    "$oid": "6b27e7a59e8b6a7dc4484f4f"
   },
   "title": "Never Let Me Go",
   "input_title": "Never Let Me Go",
@@ -3728,7 +3728,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534395d97ba7ef4c1c627"
+    "$oid": "6b27e7fa9e8b6a7dc4485151"
   },
   "title": "No Hard Feelings",
   "input_title": "No Hard Feelings",
@@ -3744,7 +3744,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341a5d97ba7ef4c1c547"
+    "$oid": "6b27e7d59e8b6a7dc4485071"
   },
   "title": "Now You See Me",
   "input_title": "Now You See Me",
@@ -3760,7 +3760,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341a5d97ba7ef4c1c545"
+    "$oid": "6b27e7d59e8b6a7dc448506f"
   },
   "title": "Now You See Me 2",
   "input_title": "Now You See Me 2",
@@ -3776,22 +3776,23 @@
 },
 {
   "_id": {
-    "$oid": "6b2534385d97ba7ef4c1c61f"
+    "$oid": "6b27e7f99e8b6a7dc4485149"
   },
   "title": "Obsession",
   "input_title": "Obsession",
-  "date": "2025",
-  "poster": null,
-  "id": "1436161",
-  "rate": 9,
+  "date": "2026",
+  "poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+  "id": "1339713",
+  "rate": 8.1,
   "genres": [
+    "Horror",
     "Thriller"
   ],
   "__v": 0
 },
 {
   "_id": {
-    "$oid": "6b2533dd5d97ba7ef4c1c383"
+    "$oid": "6b27e7889e8b6a7dc4484ead"
   },
   "title": "Old",
   "input_title": "Old",
@@ -3808,7 +3809,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343a5d97ba7ef4c1c62d"
+    "$oid": "6b27e7fb9e8b6a7dc4485157"
   },
   "title": "Old School",
   "input_title": "Old School",
@@ -3823,7 +3824,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f95d97ba7ef4c1c453"
+    "$oid": "6b27e7ad9e8b6a7dc4484f7d"
   },
   "title": "Once Upon a Time in the West",
   "input_title": "Once Upon a Time in the West",
@@ -3839,7 +3840,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533dd5d97ba7ef4c1c385"
+    "$oid": "6b27e7889e8b6a7dc4484eaf"
   },
   "title": "Oppenheimer",
   "input_title": "Oppenheimer",
@@ -3856,7 +3857,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534335d97ba7ef4c1c5f9"
+    "$oid": "6b27e7f39e8b6a7dc4485123"
   },
   "title": "Pacific Rim",
   "input_title": "Pacific Rim",
@@ -3873,7 +3874,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534335d97ba7ef4c1c5fb"
+    "$oid": "6b27e7f39e8b6a7dc4485125"
   },
   "title": "Pacific Rim: Uprising",
   "input_title": "Pacific Rim: Uprising",
@@ -3890,7 +3891,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ec5d97ba7ef4c1c3f3"
+    "$oid": "6b27e79d9e8b6a7dc4484f1d"
   },
   "title": "Paris, Texas",
   "input_title": "Paris Texas",
@@ -3905,7 +3906,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534345d97ba7ef4c1c603"
+    "$oid": "6b27e7f59e8b6a7dc448512d"
   },
   "title": "Pirates of the Caribbean: At World's End",
   "input_title": "Pirates of the Caribbean: At World's End",
@@ -3922,7 +3923,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534345d97ba7ef4c1c601"
+    "$oid": "6b27e7f49e8b6a7dc448512b"
   },
   "title": "Pirates of the Caribbean: Dead Man's Chest",
   "input_title": "Pirates of the Caribbean: Dead Man's Chest",
@@ -3939,7 +3940,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534345d97ba7ef4c1c5ff"
+    "$oid": "6b27e7f49e8b6a7dc4485129"
   },
   "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
   "input_title": "Pirates of the Caribbean: Dead Men Tell No Tales",
@@ -3956,7 +3957,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534335d97ba7ef4c1c5fd"
+    "$oid": "6b27e7f39e8b6a7dc4485127"
   },
   "title": "Pirates of the Caribbean: On Stranger Tides",
   "input_title": "Pirates of the Caribbean: On Stranger Tides",
@@ -3973,7 +3974,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534025d97ba7ef4c1c49d"
+    "$oid": "6b27e7b99e8b6a7dc4484fc7"
   },
   "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
   "input_title": "Pirates of the Caribbean: The Curse of the Black Pearl",
@@ -3990,7 +3991,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f25d97ba7ef4c1c423"
+    "$oid": "6b27e7a49e8b6a7dc4484f4d"
   },
   "title": "Precious: Based on the Novel 'Push' by Sapphire",
   "input_title": "Precious",
@@ -4005,7 +4006,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340a5d97ba7ef4c1c4d3"
+    "$oid": "6b27e7c19e8b6a7dc4484ffd"
   },
   "title": "Predator: Badlands",
   "input_title": "Predator Badland",
@@ -4022,7 +4023,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ea5d97ba7ef4c1c3e7"
+    "$oid": "6b27e79a9e8b6a7dc4484f11"
   },
   "title": "Prey",
   "input_title": "Prey",
@@ -4039,7 +4040,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533dd5d97ba7ef4c1c389"
+    "$oid": "6b27e7899e8b6a7dc4484eb3"
   },
   "title": "Prisoners",
   "input_title": "Prisoners",
@@ -4056,7 +4057,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534385d97ba7ef4c1c61b"
+    "$oid": "6b27e7f89e8b6a7dc4485145"
   },
   "title": "Project Hail Mary",
   "input_title": "Project Hail Mary",
@@ -4073,7 +4074,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f55d97ba7ef4c1c437"
+    "$oid": "6b27e7a89e8b6a7dc4484f61"
   },
   "title": "Pulp Fiction",
   "input_title": "Pulp Fiction",
@@ -4090,7 +4091,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343a5d97ba7ef4c1c62f"
+    "$oid": "6b27e7fb9e8b6a7dc4485159"
   },
   "title": "Quest for Fire",
   "input_title": "Quest for Fire",
@@ -4107,7 +4108,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533df5d97ba7ef4c1c395"
+    "$oid": "6b27e78b9e8b6a7dc4484ebf"
   },
   "title": "Rango",
   "input_title": "Rango",
@@ -4126,7 +4127,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534015d97ba7ef4c1c495"
+    "$oid": "6b27e7b89e8b6a7dc4484fbf"
   },
   "title": "Ratatouille",
   "input_title": "Ratatouille",
@@ -4144,7 +4145,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f85d97ba7ef4c1c451"
+    "$oid": "6b27e7ac9e8b6a7dc4484f7b"
   },
   "title": "Rear Window",
   "input_title": "Rear Window",
@@ -4161,7 +4162,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533df5d97ba7ef4c1c397"
+    "$oid": "6b27e78b9e8b6a7dc4484ec1"
   },
   "title": "Recep Ivedik",
   "input_title": "Recep Ivedik 1",
@@ -4176,7 +4177,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533df5d97ba7ef4c1c399"
+    "$oid": "6b27e78c9e8b6a7dc4484ec3"
   },
   "title": "Recep Ivedik 2",
   "input_title": "Recep Ivedik 2",
@@ -4191,7 +4192,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e05d97ba7ef4c1c39b"
+    "$oid": "6b27e78c9e8b6a7dc4484ec5"
   },
   "title": "Recep Ivedik 3",
   "input_title": "Recep Ivedik 3",
@@ -4206,7 +4207,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e05d97ba7ef4c1c39d"
+    "$oid": "6b27e78c9e8b6a7dc4484ec7"
   },
   "title": "Recep Ivedik 4",
   "input_title": "Recep Ivedik 4",
@@ -4221,7 +4222,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e15d97ba7ef4c1c39f"
+    "$oid": "6b27e78d9e8b6a7dc4484ec9"
   },
   "title": "Recep Ivedik 5",
   "input_title": "Recep Ivedik 5",
@@ -4236,7 +4237,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e15d97ba7ef4c1c3a1"
+    "$oid": "6b27e78d9e8b6a7dc4484ecb"
   },
   "title": "Recep Ivedik 6",
   "input_title": "Recep Ivedik 6",
@@ -4251,7 +4252,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e15d97ba7ef4c1c3a3"
+    "$oid": "6b27e78d9e8b6a7dc4484ecd"
   },
   "title": "Recep Ivedik 7",
   "input_title": "Recep Ivedik 7",
@@ -4266,7 +4267,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ec5d97ba7ef4c1c3f1"
+    "$oid": "6b27e79c9e8b6a7dc4484f1b"
   },
   "title": "Repulsion",
   "input_title": "Repulsion",
@@ -4283,7 +4284,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533df5d97ba7ef4c1c393"
+    "$oid": "6b27e78b9e8b6a7dc4484ebd"
   },
   "title": "Requiem for a Dream",
   "input_title": "Requiem for a Dream",
@@ -4298,7 +4299,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533de5d97ba7ef4c1c391"
+    "$oid": "6b27e78a9e8b6a7dc4484ebb"
   },
   "title": "Reservoir Dogs",
   "input_title": "Reservoir Dogs",
@@ -4314,7 +4315,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534065d97ba7ef4c1c4b5"
+    "$oid": "6b27e7bd9e8b6a7dc4484fdf"
   },
   "title": "Return of the Jedi",
   "input_title": "Star Wars: Episode VI - Return of the Jedi",
@@ -4331,7 +4332,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534345d97ba7ef4c1c605"
+    "$oid": "6b27e7f59e8b6a7dc448512f"
   },
   "title": "Ride Along",
   "input_title": "Ride Along",
@@ -4347,7 +4348,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534355d97ba7ef4c1c607"
+    "$oid": "6b27e7f59e8b6a7dc4485131"
   },
   "title": "Ride Along 2",
   "input_title": "Ride Along 2",
@@ -4363,7 +4364,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534075d97ba7ef4c1c4bf"
+    "$oid": "6b27e7be9e8b6a7dc4484fe9"
   },
   "title": "Rogue One: A Star Wars Story",
   "input_title": "Star Wars: Rogue One - A Star Wars Story",
@@ -4380,7 +4381,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533de5d97ba7ef4c1c38f"
+    "$oid": "6b27e78a9e8b6a7dc4484eb9"
   },
   "title": "Room",
   "input_title": "Room",
@@ -4396,7 +4397,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534355d97ba7ef4c1c609"
+    "$oid": "6b27e7f69e8b6a7dc4485133"
   },
   "title": "Rush Hour",
   "input_title": "Rush Hour",
@@ -4413,7 +4414,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534355d97ba7ef4c1c60b"
+    "$oid": "6b27e7f69e8b6a7dc4485135"
   },
   "title": "Rush Hour 2",
   "input_title": "Rush Hour 2",
@@ -4430,7 +4431,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534365d97ba7ef4c1c60d"
+    "$oid": "6b27e7f69e8b6a7dc4485137"
   },
   "title": "Rush Hour 3",
   "input_title": "Rush Hour 3",
@@ -4447,7 +4448,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534125d97ba7ef4c1c50d"
+    "$oid": "6b27e7cb9e8b6a7dc4485037"
   },
   "title": "Sausage Party",
   "input_title": "Sausage Party",
@@ -4465,7 +4466,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e25d97ba7ef4c1c3a7"
+    "$oid": "6b27e78e9e8b6a7dc4484ed1"
   },
   "title": "Saw",
   "input_title": "Saw",
@@ -4482,7 +4483,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e25d97ba7ef4c1c3a9"
+    "$oid": "6b27e78e9e8b6a7dc4484ed3"
   },
   "title": "Saw II",
   "input_title": "Saw II",
@@ -4497,7 +4498,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e45d97ba7ef4c1c3b9"
+    "$oid": "6b27e7919e8b6a7dc4484ee3"
   },
   "title": "Scott Pilgrim vs. the World",
   "input_title": "Scott Pilgrim vs The World",
@@ -4514,7 +4515,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e35d97ba7ef4c1c3b3"
+    "$oid": "6b27e7909e8b6a7dc4484edd"
   },
   "title": "Se7en",
   "input_title": "Se7en",
@@ -4531,7 +4532,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e45d97ba7ef4c1c3b5"
+    "$oid": "6b27e7909e8b6a7dc4484edf"
   },
   "title": "Seven Pounds",
   "input_title": "Seven Pounds",
@@ -4546,7 +4547,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e25d97ba7ef4c1c3ab"
+    "$oid": "6b27e78f9e8b6a7dc4484ed5"
   },
   "title": "Shutter Island",
   "input_title": "Shutter Island",
@@ -4563,7 +4564,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e85d97ba7ef4c1c3d7"
+    "$oid": "6b27e7969e8b6a7dc4484f01"
   },
   "title": "Sijjin",
   "input_title": "Siccin",
@@ -4578,7 +4579,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341a5d97ba7ef4c1c543"
+    "$oid": "6b27e7d59e8b6a7dc448506d"
   },
   "title": "Silver Linings Playbook",
   "input_title": "Silver Linings",
@@ -4595,7 +4596,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534115d97ba7ef4c1c509"
+    "$oid": "6b27e7cb9e8b6a7dc4485033"
   },
   "title": "Sing",
   "input_title": "Sing",
@@ -4613,7 +4614,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534125d97ba7ef4c1c50b"
+    "$oid": "6b27e7cb9e8b6a7dc4485035"
   },
   "title": "Sing 2",
   "input_title": "Sing 2",
@@ -4631,7 +4632,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533eb5d97ba7ef4c1c3ef"
+    "$oid": "6b27e79c9e8b6a7dc4484f19"
   },
   "title": "Small Things Like These",
   "input_title": "Small Things Like These",
@@ -4647,7 +4648,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534375d97ba7ef4c1c619"
+    "$oid": "6b27e7f89e8b6a7dc4485143"
   },
   "title": "Snowpiercer",
   "input_title": "Snowpiercer",
@@ -4664,7 +4665,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e95d97ba7ef4c1c3d9"
+    "$oid": "6b27e7979e8b6a7dc4484f03"
   },
   "title": "Society of the Snow",
   "input_title": "Society of the Snow",
@@ -4680,7 +4681,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534085d97ba7ef4c1c4c3"
+    "$oid": "6b27e7bf9e8b6a7dc4484fed"
   },
   "title": "Solo: A Star Wars Story",
   "input_title": "Star Wars: Solo - A Star Wars Story",
@@ -4697,7 +4698,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534115d97ba7ef4c1c505"
+    "$oid": "6b27e7ca9e8b6a7dc448502f"
   },
   "title": "Soul",
   "input_title": "Soul",
@@ -4716,7 +4717,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e35d97ba7ef4c1c3b1"
+    "$oid": "6b27e78f9e8b6a7dc4484edb"
   },
   "title": "Sound of Freedom",
   "input_title": "Sound of Freedom",
@@ -4732,7 +4733,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534115d97ba7ef4c1c507"
+    "$oid": "6b27e7ca9e8b6a7dc4485031"
   },
   "title": "Southpaw",
   "input_title": "Southpaw",
@@ -4748,7 +4749,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f85d97ba7ef4c1c44d"
+    "$oid": "6b27e7ac9e8b6a7dc4484f77"
   },
   "title": "Spider-Man: Across the Spider-Verse",
   "input_title": "Spider-Man: Across the Spider-Verse",
@@ -4766,7 +4767,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f95d97ba7ef4c1c459"
+    "$oid": "6b27e7ae9e8b6a7dc4484f83"
   },
   "title": "Spider-Man: Into the Spider-Verse",
   "input_title": "Spider-Man: Into the Spider-Verse",
@@ -4784,7 +4785,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534015d97ba7ef4c1c491"
+    "$oid": "6b27e7b79e8b6a7dc4484fbb"
   },
   "title": "Spider-Man: No Way Home",
   "input_title": "Spider-Man: No Way Home",
@@ -4801,7 +4802,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534055d97ba7ef4c1c4b1"
+    "$oid": "6b27e7bc9e8b6a7dc4484fdb"
   },
   "title": "Star Wars",
   "input_title": "Star Wars: Episode IV - A New Hope",
@@ -4818,7 +4819,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534065d97ba7ef4c1c4b7"
+    "$oid": "6b27e7bd9e8b6a7dc4484fe1"
   },
   "title": "Star Wars: Episode I - The Phantom Menace",
   "input_title": "Star Wars: Episode I - The Phantom Menace",
@@ -4835,7 +4836,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534065d97ba7ef4c1c4b9"
+    "$oid": "6b27e7bd9e8b6a7dc4484fe3"
   },
   "title": "Star Wars: Episode II - Attack of the Clones",
   "input_title": "Star Wars: Episode II - Attack of the Clones",
@@ -4852,7 +4853,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534075d97ba7ef4c1c4bb"
+    "$oid": "6b27e7be9e8b6a7dc4484fe5"
   },
   "title": "Star Wars: Episode III - Revenge of the Sith",
   "input_title": "Star Wars: Episode III - Revenge of the Sith",
@@ -4869,7 +4870,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534075d97ba7ef4c1c4bd"
+    "$oid": "6b27e7be9e8b6a7dc4484fe7"
   },
   "title": "Star Wars: The Force Awakens",
   "input_title": "Star Wars: Episode VII - The Force Awakens",
@@ -4886,7 +4887,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534085d97ba7ef4c1c4c1"
+    "$oid": "6b27e7bf9e8b6a7dc4484feb"
   },
   "title": "Star Wars: The Last Jedi",
   "input_title": "Star Wars: Episode VIII - The Last Jedi",
@@ -4903,7 +4904,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534085d97ba7ef4c1c4c5"
+    "$oid": "6b27e7bf9e8b6a7dc4484fef"
   },
   "title": "Star Wars: The Rise of Skywalker",
   "input_title": "Star Wars: Episode IX - The Rise of Skywalker",
@@ -4920,7 +4921,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e45d97ba7ef4c1c3b7"
+    "$oid": "6b27e7909e8b6a7dc4484ee1"
   },
   "title": "Stay",
   "input_title": "Stay",
@@ -4937,7 +4938,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e15d97ba7ef4c1c3a5"
+    "$oid": "6b27e78e9e8b6a7dc4484ecf"
   },
   "title": "Still Alice",
   "input_title": "Still Alice",
@@ -4952,7 +4953,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534095d97ba7ef4c1c4c9"
+    "$oid": "6b27e7c09e8b6a7dc4484ff3"
   },
   "title": "TRON: Legacy",
   "input_title": "Tron Legacy",
@@ -4969,7 +4970,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e55d97ba7ef4c1c3c1"
+    "$oid": "6b27e7929e8b6a7dc4484eeb"
   },
   "title": "Talk to Me",
   "input_title": "Talk to Me",
@@ -4984,7 +4985,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fe5d97ba7ef4c1c47d"
+    "$oid": "6b27e7b49e8b6a7dc4484fa7"
   },
   "title": "Taxi Driver",
   "input_title": "Taxi Driver",
@@ -5000,7 +5001,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340e5d97ba7ef4c1c4ed"
+    "$oid": "6b27e7c69e8b6a7dc4485017"
   },
   "title": "Ted",
   "input_title": "Ted",
@@ -5016,7 +5017,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340e5d97ba7ef4c1c4ef"
+    "$oid": "6b27e7c69e8b6a7dc4485019"
   },
   "title": "Ted 2",
   "input_title": "Ted 2",
@@ -5032,7 +5033,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534035d97ba7ef4c1c4a1"
+    "$oid": "6b27e7ba9e8b6a7dc4484fcb"
   },
   "title": "The Absence of Eden",
   "input_title": "Eden",
@@ -5050,7 +5051,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d15d97ba7ef4c1c331"
+    "$oid": "6b27e77b9e8b6a7dc4484e5b"
   },
   "title": "The Addams Family",
   "input_title": "Addams Family",
@@ -5066,7 +5067,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d15d97ba7ef4c1c333"
+    "$oid": "6b27e77c9e8b6a7dc4484e5d"
   },
   "title": "The Addams Family",
   "input_title": "Addams Family",
@@ -5084,7 +5085,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d15d97ba7ef4c1c335"
+    "$oid": "6b27e77c9e8b6a7dc4484e5f"
   },
   "title": "The Addams Family 2",
   "input_title": "Addams Family 2",
@@ -5102,7 +5103,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d35d97ba7ef4c1c341"
+    "$oid": "6b27e77e9e8b6a7dc4484e6b"
   },
   "title": "The Aviator",
   "input_title": "The Aviator",
@@ -5117,7 +5118,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25341b5d97ba7ef4c1c54f"
+    "$oid": "6b27e7d79e8b6a7dc4485079"
   },
   "title": "The Bad Guys",
   "input_title": "The Bad Guys",
@@ -5137,7 +5138,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e95d97ba7ef4c1c3df"
+    "$oid": "6b27e7989e8b6a7dc4484f09"
   },
   "title": "The Creator",
   "input_title": "The Creator",
@@ -5154,7 +5155,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f45d97ba7ef4c1c431"
+    "$oid": "6b27e7a79e8b6a7dc4484f5b"
   },
   "title": "The Dark Knight",
   "input_title": "The Dark Knight",
@@ -5171,7 +5172,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fa5d97ba7ef4c1c45f"
+    "$oid": "6b27e7af9e8b6a7dc4484f89"
   },
   "title": "The Dark Knight Rises",
   "input_title": "The Dark Knight Rises",
@@ -5188,7 +5189,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f75d97ba7ef4c1c449"
+    "$oid": "6b27e7ab9e8b6a7dc4484f73"
   },
   "title": "The Departed",
   "input_title": "The Departed",
@@ -5205,7 +5206,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f35d97ba7ef4c1c42b"
+    "$oid": "6b27e7a69e8b6a7dc4484f55"
   },
   "title": "The Devil's Advocate",
   "input_title": "The Devil's Advocate",
@@ -5222,7 +5223,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534365d97ba7ef4c1c60f"
+    "$oid": "6b27e7f69e8b6a7dc4485139"
   },
   "title": "The Dictator",
   "input_title": "The Dictator",
@@ -5237,7 +5238,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534325d97ba7ef4c1c5f5"
+    "$oid": "6b27e7f29e8b6a7dc448511f"
   },
   "title": "The Emperor's New Groove",
   "input_title": "The Emperor's New Groove",
@@ -5256,7 +5257,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534055d97ba7ef4c1c4b3"
+    "$oid": "6b27e7bc9e8b6a7dc4484fdd"
   },
   "title": "The Empire Strikes Back",
   "input_title": "Star Wars: Episode V - The Empire Strikes Back",
@@ -5273,7 +5274,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343b5d97ba7ef4c1c635"
+    "$oid": "6b27e7fc9e8b6a7dc448515f"
   },
   "title": "The End of Oak Street",
   "input_title": "The End of Oak Street",
@@ -5290,7 +5291,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d75d97ba7ef4c1c35b"
+    "$oid": "6b27e7829e8b6a7dc4484e85"
   },
   "title": "The Fabelmans",
   "input_title": "Fabelmans",
@@ -5305,7 +5306,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534105d97ba7ef4c1c4ff"
+    "$oid": "6b27e7c99e8b6a7dc4485029"
   },
   "title": "The Fault in Our Stars",
   "input_title": "The Fault in Our Stars",
@@ -5321,7 +5322,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534225d97ba7ef4c1c57f"
+    "$oid": "6b27e7de9e8b6a7dc44850a9"
   },
   "title": "The Final Destination",
   "input_title": "Final Destination 4",
@@ -5337,7 +5338,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f45d97ba7ef4c1c42f"
+    "$oid": "6b27e7a69e8b6a7dc4484f59"
   },
   "title": "The Godfather",
   "input_title": "The Godfather",
@@ -5353,7 +5354,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f45d97ba7ef4c1c433"
+    "$oid": "6b27e7a79e8b6a7dc4484f5d"
   },
   "title": "The Godfather Part II",
   "input_title": "The Godfather Part II",
@@ -5369,7 +5370,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f55d97ba7ef4c1c439"
+    "$oid": "6b27e7a89e8b6a7dc4484f63"
   },
   "title": "The Good, the Bad and the Ugly",
   "input_title": "The Good, the Bad and the Ugly",
@@ -5384,7 +5385,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534015d97ba7ef4c1c493"
+    "$oid": "6b27e7b89e8b6a7dc4484fbd"
   },
   "title": "The Grand Budapest Hotel",
   "input_title": "The Grand Budapest Hotel",
@@ -5400,7 +5401,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fa5d97ba7ef4c1c45d"
+    "$oid": "6b27e7ae9e8b6a7dc4484f87"
   },
   "title": "The Great Dictator",
   "input_title": "The Great Dictator",
@@ -5416,7 +5417,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f65d97ba7ef4c1c443"
+    "$oid": "6b27e7aa9e8b6a7dc4484f6d"
   },
   "title": "The Green Mile",
   "input_title": "The Green Mile",
@@ -5433,7 +5434,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533d85d97ba7ef4c1c365"
+    "$oid": "6b27e7839e8b6a7dc4484e8f"
   },
   "title": "The Grey",
   "input_title": "The Grey",
@@ -5450,7 +5451,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e75d97ba7ef4c1c3cb"
+    "$oid": "6b27e7949e8b6a7dc4484ef5"
   },
   "title": "The Hobbit: An Unexpected Journey",
   "input_title": "The Hobbit: An Unexpected Journey",
@@ -5467,7 +5468,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e75d97ba7ef4c1c3cf"
+    "$oid": "6b27e7949e8b6a7dc4484ef9"
   },
   "title": "The Hobbit: The Battle of the Five Armies",
   "input_title": "The Hobbit: The Battle of the Five Armies",
@@ -5484,7 +5485,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e75d97ba7ef4c1c3cd"
+    "$oid": "6b27e7949e8b6a7dc4484ef7"
   },
   "title": "The Hobbit: The Desolation of Smaug",
   "input_title": "The Hobbit: The Desolation of Smaug",
@@ -5501,7 +5502,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340d5d97ba7ef4c1c4eb"
+    "$oid": "6b27e7c59e8b6a7dc4485015"
   },
   "title": "The Housemaid",
   "input_title": "The Housemaid",
@@ -5517,7 +5518,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534195d97ba7ef4c1c53b"
+    "$oid": "6b27e7d39e8b6a7dc4485065"
   },
   "title": "The Hunger Games",
   "input_title": "The Hunger Games",
@@ -5535,7 +5536,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534195d97ba7ef4c1c541"
+    "$oid": "6b27e7d49e8b6a7dc448506b"
   },
   "title": "The Hunger Games: Catching Fire",
   "input_title": "The Hunger Games: Catching Fire",
@@ -5552,7 +5553,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534195d97ba7ef4c1c53d"
+    "$oid": "6b27e7d49e8b6a7dc4485067"
   },
   "title": "The Hunger Games: Mockingjay - Part 1",
   "input_title": "The Hunger Games: Mockingjay - Part 1",
@@ -5569,7 +5570,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534195d97ba7ef4c1c53f"
+    "$oid": "6b27e7d49e8b6a7dc4485069"
   },
   "title": "The Hunger Games: Mockingjay - Part 2",
   "input_title": "The Hunger Games: Mockingjay - Part 2",
@@ -5586,7 +5587,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f35d97ba7ef4c1c427"
+    "$oid": "6b27e7a59e8b6a7dc4484f51"
   },
   "title": "The Hunt",
   "input_title": "The Hunt",
@@ -5601,7 +5602,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534035d97ba7ef4c1c49f"
+    "$oid": "6b27e7b99e8b6a7dc4484fc9"
   },
   "title": "The Incredibles",
   "input_title": "The Incredibles",
@@ -5619,7 +5620,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534035d97ba7ef4c1c4a3"
+    "$oid": "6b27e7ba9e8b6a7dc4484fcd"
   },
   "title": "The Intouchables",
   "input_title": "The Intouchables",
@@ -5635,7 +5636,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534395d97ba7ef4c1c629"
+    "$oid": "6b27e7fa9e8b6a7dc4485153"
   },
   "title": "The Invite",
   "input_title": "The Invite",
@@ -5652,7 +5653,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342c5d97ba7ef4c1c5c7"
+    "$oid": "6b27e7ea9e8b6a7dc44850f1"
   },
   "title": "The Karate Kid",
   "input_title": "The Karate Kid",
@@ -5670,12 +5671,12 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ff5d97ba7ef4c1c481"
+    "$oid": "6b27e7b49e8b6a7dc4484fab"
   },
   "title": "The Kid",
   "input_title": "The Kid",
   "date": "1921",
-  "poster": "/drgMcyTsySQBnUPGaBThCHGdlWT.jpg",
+  "poster": "/v4s4GMYljk7d8YYg13rlWJgoAiO.jpg",
   "id": "10098",
   "rate": 8.1,
   "genres": [
@@ -5686,7 +5687,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533eb5d97ba7ef4c1c3ed"
+    "$oid": "6b27e79c9e8b6a7dc4484f17"
   },
   "title": "The Killer",
   "input_title": "The Killer",
@@ -5702,7 +5703,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342c5d97ba7ef4c1c5c9"
+    "$oid": "6b27e7ea9e8b6a7dc44850f3"
   },
   "title": "The King's Man",
   "input_title": "The King's Man",
@@ -5719,7 +5720,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ed5d97ba7ef4c1c3fb"
+    "$oid": "6b27e79e9e8b6a7dc4484f25"
   },
   "title": "The King's Speech",
   "input_title": "The Kings Speech",
@@ -5735,7 +5736,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533db5d97ba7ef4c1c375"
+    "$oid": "6b27e7869e8b6a7dc4484e9f"
   },
   "title": "The Little Hours",
   "input_title": "The Little Hours",
@@ -5750,7 +5751,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343b5d97ba7ef4c1c639"
+    "$oid": "6b27e7fd9e8b6a7dc4485163"
   },
   "title": "The Lord of the Rings",
   "input_title": "The Lord of the Rings",
@@ -5767,7 +5768,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533ef5d97ba7ef4c1c40b"
+    "$oid": "6b27e7a09e8b6a7dc4484f35"
   },
   "title": "The Lord of the Rings: The Fellowship of the Ring",
   "input_title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -5784,7 +5785,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f55d97ba7ef4c1c435"
+    "$oid": "6b27e7a89e8b6a7dc4484f5f"
   },
   "title": "The Lord of the Rings: The Return of the King",
   "input_title": "The Lord of the Rings: The Return of the King",
@@ -5801,7 +5802,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f55d97ba7ef4c1c43b"
+    "$oid": "6b27e7a99e8b6a7dc4484f65"
   },
   "title": "The Lord of the Rings: The Two Towers",
   "input_title": "The Lord of the Rings: The Two Towers",
@@ -5818,7 +5819,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534045d97ba7ef4c1c4a7"
+    "$oid": "6b27e7bb9e8b6a7dc4484fd1"
   },
   "title": "The Matrix",
   "input_title": "The Matrix",
@@ -5834,7 +5835,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534045d97ba7ef4c1c4a9"
+    "$oid": "6b27e7bb9e8b6a7dc4484fd3"
   },
   "title": "The Matrix Reloaded",
   "input_title": "The Matrix Reloaded",
@@ -5851,7 +5852,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534055d97ba7ef4c1c4ad"
+    "$oid": "6b27e7bb9e8b6a7dc4484fd7"
   },
   "title": "The Matrix Resurrections",
   "input_title": "The Matrix Resurrections",
@@ -5868,7 +5869,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534045d97ba7ef4c1c4ab"
+    "$oid": "6b27e7bb9e8b6a7dc4484fd5"
   },
   "title": "The Matrix Revolutions",
   "input_title": "The Matrix Revolutions",
@@ -5885,7 +5886,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340e5d97ba7ef4c1c4f1"
+    "$oid": "6b27e7c79e8b6a7dc448501b"
   },
   "title": "The Maze Runner",
   "input_title": "The Maze Runner",
@@ -5903,7 +5904,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342f5d97ba7ef4c1c5dd"
+    "$oid": "6b27e7ee9e8b6a7dc4485107"
   },
   "title": "The Mechanic",
   "input_title": "The Mechanic",
@@ -5920,7 +5921,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25342f5d97ba7ef4c1c5df"
+    "$oid": "6b27e7ef9e8b6a7dc4485109"
   },
   "title": "The Meg",
   "input_title": "The Meg",
@@ -5937,7 +5938,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343c5d97ba7ef4c1c63b"
+    "$oid": "6b27e7fd9e8b6a7dc4485165"
   },
   "title": "The Odyssey",
   "input_title": "The Odyssey",
@@ -5954,7 +5955,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533dd5d97ba7ef4c1c387"
+    "$oid": "6b27e7899e8b6a7dc4484eb1"
   },
   "title": "The Orphanage",
   "input_title": "The Orphanage",
@@ -5971,7 +5972,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533de5d97ba7ef4c1c38d"
+    "$oid": "6b27e78a9e8b6a7dc4484eb7"
   },
   "title": "The Pale Blue Eye",
   "input_title": "Pale Blue Eye",
@@ -5989,7 +5990,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f75d97ba7ef4c1c447"
+    "$oid": "6b27e7ab9e8b6a7dc4484f71"
   },
   "title": "The Pianist",
   "input_title": "The Pianist",
@@ -6005,7 +6006,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533eb5d97ba7ef4c1c3e9"
+    "$oid": "6b27e79a9e8b6a7dc4484f13"
   },
   "title": "The Platform 2",
   "input_title": "The Platform 2",
@@ -6022,7 +6023,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533de5d97ba7ef4c1c38b"
+    "$oid": "6b27e7899e8b6a7dc4484eb5"
   },
   "title": "The Prestige",
   "input_title": "Prestige",
@@ -6039,7 +6040,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340c5d97ba7ef4c1c4e3"
+    "$oid": "6b27e7c49e8b6a7dc448500d"
   },
   "title": "The Pursuit of Happyness",
   "input_title": "The Pursuit Of Happyness",
@@ -6054,7 +6055,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f15d97ba7ef4c1c417"
+    "$oid": "6b27e7a29e8b6a7dc4484f41"
   },
   "title": "The Revenant",
   "input_title": "The Revenant",
@@ -6071,7 +6072,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e35d97ba7ef4c1c3ad"
+    "$oid": "6b27e78f9e8b6a7dc4484ed7"
   },
   "title": "The Shawshank Redemption",
   "input_title": "Shawshank Redemption",
@@ -6087,7 +6088,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fa5d97ba7ef4c1c45b"
+    "$oid": "6b27e7ae9e8b6a7dc4484f85"
   },
   "title": "The Shining",
   "input_title": "The Shining",
@@ -6103,7 +6104,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e35d97ba7ef4c1c3af"
+    "$oid": "6b27e78f9e8b6a7dc4484ed9"
   },
   "title": "The Silence of the Lambs",
   "input_title": "Silence of the Lambs",
@@ -6120,7 +6121,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534085d97ba7ef4c1c4c7"
+    "$oid": "6b27e7bf9e8b6a7dc4484ff1"
   },
   "title": "The Social Network",
   "input_title": "The Social Network",
@@ -6135,7 +6136,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fd5d97ba7ef4c1c473"
+    "$oid": "6b27e7b29e8b6a7dc4484f9d"
   },
   "title": "The Sting",
   "input_title": "The Sting",
@@ -6152,7 +6153,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e95d97ba7ef4c1c3db"
+    "$oid": "6b27e7979e8b6a7dc4484f05"
   },
   "title": "The Substance",
   "input_title": "The Substance",
@@ -6168,7 +6169,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343a5d97ba7ef4c1c62b"
+    "$oid": "6b27e7fb9e8b6a7dc4485155"
   },
   "title": "The Ugly Truth",
   "input_title": "The Ugly Truth",
@@ -6184,7 +6185,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e65d97ba7ef4c1c3c5"
+    "$oid": "6b27e7939e8b6a7dc4484eef"
   },
   "title": "The Way Back",
   "input_title": "The Way Back",
@@ -6201,14 +6202,14 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e55d97ba7ef4c1c3bf"
+    "$oid": "6b27e7929e8b6a7dc4484ee9"
   },
   "title": "The Whale",
   "input_title": "The Whale",
   "date": "2022",
   "poster": "/jQ0gylJMxWSL490sy0RrPj1Lj7e.jpg",
   "id": "785084",
-  "rate": 7.8,
+  "rate": 7.7,
   "genres": [
     "Drama"
   ],
@@ -6216,7 +6217,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fe5d97ba7ef4c1c479"
+    "$oid": "6b27e7b39e8b6a7dc4484fa3"
   },
   "title": "The Wolf of Wall Street",
   "input_title": "The Wolf of Wall Street",
@@ -6233,7 +6234,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f15d97ba7ef4c1c419"
+    "$oid": "6b27e7a39e8b6a7dc4484f43"
   },
   "title": "Threads",
   "input_title": "Threads",
@@ -6250,7 +6251,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534005d97ba7ef4c1c489"
+    "$oid": "6b27e7b69e8b6a7dc4484fb3"
   },
   "title": "Three Billboards Outside Ebbing, Missouri",
   "input_title": "Three Billboards Outside Ebbing, Missouri",
@@ -6266,7 +6267,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fb5d97ba7ef4c1c467"
+    "$oid": "6b27e7b09e8b6a7dc4484f91"
   },
   "title": "Toy Story",
   "input_title": "Toy Story",
@@ -6284,7 +6285,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fc5d97ba7ef4c1c46d"
+    "$oid": "6b27e7b19e8b6a7dc4484f97"
   },
   "title": "Toy Story 3",
   "input_title": "Toy Story 3",
@@ -6301,7 +6302,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534385d97ba7ef4c1c621"
+    "$oid": "6b27e7f99e8b6a7dc448514b"
   },
   "title": "Toy Story 5",
   "input_title": "Toy Story 5",
@@ -6319,7 +6320,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e45d97ba7ef4c1c3bb"
+    "$oid": "6b27e7919e8b6a7dc4484ee5"
   },
   "title": "Trainspotting",
   "input_title": "Trainspotting",
@@ -6335,7 +6336,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e55d97ba7ef4c1c3bd"
+    "$oid": "6b27e7919e8b6a7dc4484ee7"
   },
   "title": "Truth or Dare",
   "input_title": "Truth or Dare",
@@ -6351,7 +6352,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25343a5d97ba7ef4c1c633"
+    "$oid": "6b27e7fc9e8b6a7dc448515d"
   },
   "title": "Twin Peaks: Fire Walk with Me",
   "input_title": "Twin Peaks Fire Walk With Me",
@@ -6368,7 +6369,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533fd5d97ba7ef4c1c471"
+    "$oid": "6b27e7b29e8b6a7dc4484f9b"
   },
   "title": "Up",
   "input_title": "Up",
@@ -6386,7 +6387,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f95d97ba7ef4c1c457"
+    "$oid": "6b27e7ad9e8b6a7dc4484f81"
   },
   "title": "WALL·E",
   "input_title": "WALL·E",
@@ -6403,7 +6404,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533f75d97ba7ef4c1c44b"
+    "$oid": "6b27e7ab9e8b6a7dc4484f75"
   },
   "title": "Whiplash",
   "input_title": "Whiplash",
@@ -6420,7 +6421,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534115d97ba7ef4c1c503"
+    "$oid": "6b27e7ca9e8b6a7dc448502d"
   },
   "title": "Why Him?",
   "input_title": "Why Him",
@@ -6435,7 +6436,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e65d97ba7ef4c1c3c3"
+    "$oid": "6b27e7929e8b6a7dc4484eed"
   },
   "title": "World War Z",
   "input_title": "World War Z",
@@ -6452,7 +6453,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340c5d97ba7ef4c1c4df"
+    "$oid": "6b27e7c39e8b6a7dc4485009"
   },
   "title": "Wrong Turn",
   "input_title": "Wrong Turn",
@@ -6468,7 +6469,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340a5d97ba7ef4c1c4d5"
+    "$oid": "6b27e7c29e8b6a7dc4484fff"
   },
   "title": "Wrong Turn 2: Dead End",
   "input_title": "Wrong Turn 2 Dead End",
@@ -6484,7 +6485,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340b5d97ba7ef4c1c4d7"
+    "$oid": "6b27e7c29e8b6a7dc4485001"
   },
   "title": "Wrong Turn 3: Left for Dead",
   "input_title": "Wrong Turn 3 Left For Dead",
@@ -6500,7 +6501,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340b5d97ba7ef4c1c4d9"
+    "$oid": "6b27e7c29e8b6a7dc4485003"
   },
   "title": "Wrong Turn 4: Bloody Beginnings",
   "input_title": "Wrong Turn 4 Bloody Beginnings",
@@ -6516,7 +6517,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340b5d97ba7ef4c1c4db"
+    "$oid": "6b27e7c39e8b6a7dc4485005"
   },
   "title": "Wrong Turn 5: Bloodlines",
   "input_title": "Wrong Turn 5",
@@ -6532,7 +6533,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340b5d97ba7ef4c1c4dd"
+    "$oid": "6b27e7c39e8b6a7dc4485007"
   },
   "title": "Wrong Turn 6: Last Resort",
   "input_title": "Wrong Turn 6 Last Resort",
@@ -6547,7 +6548,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e65d97ba7ef4c1c3c7"
+    "$oid": "6b27e7939e8b6a7dc4484ef1"
   },
   "title": "You People",
   "input_title": "You People",
@@ -6563,7 +6564,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2533e65d97ba7ef4c1c3c9"
+    "$oid": "6b27e7939e8b6a7dc4484ef3"
   },
   "title": "Zodiac",
   "input_title": "Zodiac",
@@ -6580,7 +6581,7 @@
 },
 {
   "_id": {
-    "$oid": "6b2534105d97ba7ef4c1c501"
+    "$oid": "6b27e7c99e8b6a7dc448502b"
   },
   "title": "Zootopia",
   "input_title": "Zootopia",
@@ -6598,7 +6599,7 @@
 },
 {
   "_id": {
-    "$oid": "6b25340c5d97ba7ef4c1c4e1"
+    "$oid": "6b27e7c49e8b6a7dc448500b"
   },
   "title": "Zootopia 2",
   "input_title": "Zootopia 2",
